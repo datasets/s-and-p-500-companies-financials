@@ -1,97 +1,97 @@
 company,sector,market_cap_b,pe_ratio
-3M,Industrial Conglomerates,98.81,28.54
+3M,Industrial Conglomerates,98.81,28.33
 A. O. Smith,Building Products,9.05,18.83
 Abbott Laboratories,Health Care Equipment,187.17,40.32
 AbbVie,Biotechnology,515.93,50.15
 Accenture,IT Consulting & Other Services,142.86,17.83
-Adobe Inc.,Application Software,91.38,13.11
+Adobe Inc.,Application Software,91.38,13.0
 Advanced Micro Devices,Semiconductors,702.64,90.71
 AES Corporation,Independent Power Producers & Energy Traders,10.72,6.04
 Aflac,Life & Health Insurance,63.03,18.6
-Agilent Technologies,Life Sciences Tools & Services,50.75,34.96
-Airbnb,"Hotels, Resorts & Cruise Lines",106.91,33.61
-Akamai Technologies,Internet Services & Infrastructure,13.07,35.26
+Agilent Technologies,Life Sciences Tools & Services,50.75,34.62
+Airbnb,"Hotels, Resorts & Cruise Lines",106.91,32.28
+Akamai Technologies,Internet Services & Infrastructure,13.07,34.46
 Albemarle Corporation,Specialty Chemicals,9.79,19.98
-Align Technology,Health Care Supplies,11.7,24.19
+Align Technology,Health Care Supplies,11.7,24.12
 Allegion,Building Products,16.17,23.85
 Alliant Energy,Electric Utilities,18.99,20.4
 Allstate,Property & Casualty Insurance,67.43,6.18
 Alphabet Inc. (Class A),Interactive Media & Services,3380.36,14.36
 Alphabet Inc. (Class C),Interactive Media & Services,3349.38,14.23
-Altria,Tobacco,127.9,15.85
+Altria,Tobacco,127.9,15.72
 Amazon,Broadline Retail,2747.83,20.54
-Amcor,Paper & Plastic Packaging Products & Materials,21.04,19.55
-Amentum,Diversified Support Services,6.05,17.91
+Amcor,Paper & Plastic Packaging Products & Materials,21.04,19.47
+Amentum,Diversified Support Services,6.05,18.04
 Ameren,Multi-Utilities,31.81,19.97
 American Electric Power,Electric Utilities,69.52,20.86
 American Express,Consumer Finance,212.16,17.83
 American International Group,Multi-line Insurance,42.8,13.47
-American Tower,Telecom Tower REITs,85.76,26.05
-American Water Works,Water Utilities,30.61,26.6
+American Tower,Telecom Tower REITs,85.76,26.01
+American Water Works,Water Utilities,30.61,26.46
 Ameriprise Financial,Asset Management & Custody Banks,44.02,11.26
 Ametek,Electrical Components & Equipment,52.82,32.49
-Amgen,Biotechnology,256.44,27.48
-Amphenol,Electronic Components,185.54,32.53
-Analog Devices,Semiconductors,167.01,33.89
+Amgen,Biotechnology,256.44,27.2
+Amphenol,Electronic Components,185.54,31.7
+Analog Devices,Semiconductors,167.01,32.61
 Aon,Insurance Brokers,73.92,19.07
 APA Corporation,Oil & Gas Exploration & Production,15.48,7.5
 Apple Inc.,"Technology Hardware, Storage & Peripherals",5210.37,39.93
-Applied Materials,Semiconductor Materials & Equipment,255.57,25.52
+Applied Materials,Semiconductor Materials & Equipment,255.57,24.66
 Aptiv,Automotive Parts & Equipment,7.71,10.64
 Arch Capital Group,Property & Casualty Insurance,35.92,9.02
-Archer Daniels Midland,Agricultural Products & Services,32.28,13.25
+Archer Daniels Midland,Agricultural Products & Services,32.28,13.02
 Arista Networks,Communications Equipment,220.75,46.84
 Arthur J. Gallagher & Co.,Insurance Brokers,75.0,44.66
-Assurant,Multi-line Insurance,16.1,15.48
-AT&T,Integrated Telecommunication Services,156.35,12.41
+Assurant,Multi-line Insurance,16.1,15.36
+AT&T,Integrated Telecommunication Services,156.35,12.28
 Atmos Energy,Gas Utilities,29.47,20.4
 Autodesk,Application Software,52.39,31.29
-Automatic Data Processing,Human Resource & Employment Services,126.1,28.32
+Automatic Data Processing,Human Resource & Employment Services,126.1,28.07
 AutoZone,Automotive Retail,54.71,22.28
 AvalonBay Communities,Multi-Family Residential REITs,26.28,25.25
-Avery Dennison,Paper & Plastic Packaging Products & Materials,14.52,20.81
-Baker Hughes,Oil & Gas Equipment & Services,47.14,16.31
+Avery Dennison,Paper & Plastic Packaging Products & Materials,14.52,20.74
+Baker Hughes,Oil & Gas Equipment & Services,47.14,15.93
 Ball Corporation,"Metal, Glass & Plastic Containers",17.45,33.69
 Bank of America,Diversified Banks,338.59,11.71
-Becton Dickinson,Health Care Equipment,59.47,43.35
-Best Buy,Computer & Electronics Retail,21.85,14.86
+Becton Dickinson,Health Care Equipment,59.47,43.7
+Best Buy,Computer & Electronics Retail,21.85,14.63
 Bio-Techne,Life Sciences Tools & Services,11.44,66.81
-BlackRock,Asset Management & Custody Banks,180.21,26.57
+BlackRock,Asset Management & Custody Banks,180.21,26.0
 Blackstone Inc.,Asset Management & Custody Banks,150.54,27.16
-Boeing,Aerospace & Defense,132.53,17.26
-Booking Holdings,"Hotels, Resorts & Cruise Lines",111.85,16.31
+Boeing,Aerospace & Defense,132.53,16.98
+Booking Holdings,"Hotels, Resorts & Cruise Lines",111.85,16.22
 BorgWarner,Automotive Parts & Equipment,10.13,21.37
 Boston Scientific,Health Care Equipment,65.59,19.09
-Bristol Myers Squibb,Pharmaceuticals,124.93,13.55
+Bristol Myers Squibb,Pharmaceuticals,124.93,13.64
 Broadcom,Semiconductors,1491.0,39.89
-Broadridge Financial Solutions,Data Processing & Outsourced Services,21.13,20.69
+Broadridge Financial Solutions,Data Processing & Outsourced Services,21.13,20.73
 Brown & Brown,Insurance Brokers,26.0,24.8
 Bunge Global,Agricultural Products & Services,17.56,15.7
-"BXP, Inc.",Office REITs,11.6,19.23
-C.H. Robinson,Air Freight & Logistics,17.04,26.39
-Cadence Design Systems,Application Software,83.39,60.42
-Camden Property Trust,Multi-Family Residential REITs,9.9,9.25
+"BXP, Inc.",Office REITs,11.6,19.18
+C.H. Robinson,Air Freight & Logistics,17.04,26.01
+Cadence Design Systems,Application Software,83.39,58.67
+Camden Property Trust,Multi-Family Residential REITs,9.9,9.27
 Campbell Soup Company,Packaged Foods & Meats,7.23,18.45
 Capital One,Consumer Finance,111.24,11.33
 Cardinal Health,Health Care Distributors,65.38,36.59
 CarMax,Automotive Retail,7.44,24.85
 Carnival,"Hotels, Resorts & Cruise Lines",37.85,12.4
-Caterpillar Inc.,Construction Machinery & Heavy Transportation Equipment,257.05,22.05
-Cboe Global Markets,Financial Exchanges & Data,36.63,24.99
+Caterpillar Inc.,Construction Machinery & Heavy Transportation Equipment,257.05,21.33
+Cboe Global Markets,Financial Exchanges & Data,36.63,25.04
 CBRE Group,Real Estate Services,40.29,29.94
 CDW,Technology Distributors,22.35,20.9
 Celanese,Specialty Chemicals,5.11,18.87
-Cencora,Health Care Distributors,67.46,19.74
+Cencora,Health Care Distributors,67.46,19.73
 Centene Corporation,Managed Health Care,32.57,22.6
-CenterPoint Energy,Multi-Utilities,26.63,23.09
+CenterPoint Energy,Multi-Utilities,26.63,23.23
 CF Industries,Fertilizers & Agricultural Chemicals,17.48,8.43
-Charles Schwab Corporation,Investment Banking & Brokerage,162.35,16.08
+Charles Schwab Corporation,Investment Banking & Brokerage,162.35,15.97
 Charter Communications,Cable & Satellite,27.55,14.46
 Chevron Corporation,Integrated Oil & Gas,414.54,15.6
 Chipotle Mexican Grill,Restaurants,47.21,34.24
 Chubb Limited,Property & Casualty Insurance,145.58,13.36
-Church & Dwight,Household Products,26.58,34.55
-Cigna,Health Care Services,71.7,12.0
+Church & Dwight,Household Products,26.58,34.76
+Cigna,Health Care Services,71.7,11.97
 Cincinnati Financial,Property & Casualty Insurance,29.65,11.33
 Cintas,Diversified Support Services,90.76,45.08
 Cisco,Communications Equipment,382.58,25.81
@@ -103,7 +103,7 @@ CMS Energy,Multi-Utilities,22.52,25.64
 Coca-Cola Company (The),Soft Drinks & Non-alcoholic Beverages,419.01,28.73
 Cognizant,IT Consulting & Other Services,28.35,11.57
 Colgate-Palmolive,Household Products,79.3,38.82
-Comcast,Cable & Satellite,92.61,8.25
+Comcast,Cable & Satellite,92.61,8.15
 ConocoPhillips,Oil & Gas Exploration & Production,161.74,14.42
 Consolidated Edison,Multi-Utilities,44.61,19.29
 Constellation Brands,Distillers & Vintners,23.86,12.99
@@ -113,94 +113,94 @@ Copart,Diversified Support Services,30.76,21.42
 Corning Inc.,Electronic Components,90.52,42.54
 Corpay,Transaction & Payment Processing Services,29.32,25.2
 Corteva,Fertilizers & Agricultural Chemicals,5.51,6.35
-CoStar Group,Real Estate Services,14.05,81.21
+CoStar Group,Real Estate Services,14.05,79.36
 Costco,Consumer Staples Merchandise Retail,486.47,52.88
-Crown Castle,Telecom Tower REITs,35.83,33.82
+Crown Castle,Telecom Tower REITs,35.83,33.55
 CSX Corporation,Rail Transportation,94.71,26.76
-Cummins,Construction Machinery & Heavy Transportation Equipment,59.07,17.99
+Cummins,Construction Machinery & Heavy Transportation Equipment,59.07,17.56
 CVS Health,Health Care Services,105.7,9.59
 D. R. Horton,Homebuilding,41.96,15.51
-Danaher Corporation,Life Sciences Tools & Services,161.03,37.9
+Danaher Corporation,Life Sciences Tools & Services,161.03,37.65
 Darden Restaurants,Restaurants,27.52,23.62
 DaVita,Health Care Services,10.35,12.45
-Deckers Brands,Footwear,11.6,11.52
+Deckers Brands,Footwear,11.6,11.34
 Deere & Company,Agricultural & Farm Machinery,176.4,36.37
 Dell Technologies,"Technology Hardware, Storage & Peripherals",201.53,18.43
 Delta Air Lines,Passenger Airlines,55.8,16.93
 Devon Energy,Oil & Gas Exploration & Production,48.83,10.06
-Dexcom,Health Care Equipment,31.76,33.52
+Dexcom,Health Care Equipment,31.76,33.39
 Diamondback Energy,Oil & Gas Exploration & Production,50.88,24.53
 Digital Realty,Data Center REITs,64.36,70.53
 Dollar General,Consumer Staples Merchandise Retail,30.63,18.03
-Dollar Tree,Consumer Staples Merchandise Retail,27.61,17.98
+Dollar Tree,Consumer Staples Merchandise Retail,27.61,18.43
 Dominion Energy,Multi-Utilities,59.76,22.42
 Domino's,Restaurants,11.79,19.74
 Dover Corporation,Industrial Machinery & Supplies & Components,27.52,24.14
 DTE Energy,Multi-Utilities,28.71,21.02
 Duke Energy,Electric Utilities,102.85,19.34
-DuPont,Specialty Chemicals,20.84,54.8
+DuPont,Specialty Chemicals,20.84,53.5
 Eastman Chemical Company,Specialty Chemicals,7.15,11.13
-Eaton Corporation,Electrical Components & Equipment,126.62,32.56
-eBay,Broadline Retail,49.75,24.74
+Eaton Corporation,Electrical Components & Equipment,126.62,31.74
+eBay,Broadline Retail,49.75,25.24
 Ecolab,Specialty Chemicals,87.41,42.4
 Edison International,Electric Utilities,24.45,6.75
 Edwards Lifesciences,Health Care Equipment,60.95,61.63
 Electronic Arts,Interactive Home Entertainment,52.93,59.74
 Elevance Health,Managed Health Care,84.96,16.7
 Emerson Electric,Electrical Components & Equipment,89.03,33.88
-Enphase Energy,Semiconductor Materials & Equipment,2.87,32.37
-Entergy,Electric Utilities,51.58,24.7
+Enphase Energy,Semiconductor Materials & Equipment,2.87,30.99
+Entergy,Electric Utilities,51.58,24.53
 EOG Resources,Oil & Gas Exploration & Production,77.1,9.6
-EPAM Systems,IT Consulting & Other Services,8.36,20.56
-EQT Corporation,Oil & Gas Exploration & Production,32.44,12.29
+EPAM Systems,IT Consulting & Other Services,8.36,20.66
+EQT Corporation,Oil & Gas Exploration & Production,32.44,12.2
 Equifax,Research & Consulting Services,21.7,30.01
 Equinix,Data Center REITs,97.49,59.15
 Equity Residential,Multi-Family Residential REITs,24.61,28.68
-Erie Indemnity,Insurance Brokers,14.66,25.46
+Erie Indemnity,Insurance Brokers,14.66,25.42
 Essex Property Trust,Multi-Family Residential REITs,19.38,52.09
-Everest Group,Reinsurance,16.15,9.16
-Evergy,Electric Utilities,20.55,19.52
+Everest Group,Reinsurance,16.15,9.11
+Evergy,Electric Utilities,20.55,19.56
 Eversource Energy,Electric Utilities,27.5,19.27
-Exelon,Electric Utilities,48.29,18.23
-Expedia Group,"Hotels, Resorts & Cruise Lines",29.24,14.45
+Exelon,Electric Utilities,48.29,18.16
+Expedia Group,"Hotels, Resorts & Cruise Lines",29.24,14.14
 Expeditors International,Air Freight & Logistics,25.75,25.34
 Extra Space Storage,Self-Storage REITs,35.29,32.88
 ExxonMobil,Integrated Oil & Gas,653.41,16.48
 "F5, Inc.",Communications Equipment,18.38,25.79
 FactSet,Financial Exchanges & Data,11.39,22.18
 Fair Isaac,Application Software,15.15,19.51
-Fastenal,Trading Companies & Distributors,61.28,43.42
-Federal Realty Investment Trust,Retail REITs,9.91,22.9
-FedEx,Air Freight & Logistics,72.98,16.8
+Fastenal,Trading Companies & Distributors,61.28,43.07
+Federal Realty Investment Trust,Retail REITs,9.91,22.85
+FedEx,Air Freight & Logistics,72.98,16.65
 Fidelity National Information Services,Transaction & Payment Processing Services,14.54,4.22
-Fifth Third Bancorp,Regional Banks,47.05,17.47
-First Solar,Semiconductors,16.1,8.66
+Fifth Third Bancorp,Regional Banks,47.05,17.36
+First Solar,Semiconductors,16.1,8.55
 FirstEnergy,Electric Utilities,27.7,22.87
 Fortinet,Systems Software,102.48,45.58
 Fortive,Industrial Machinery & Supplies & Components,19.65,31.29
-Fox Corporation (Class A),Broadcasting,37.27,13.96
-Fox Corporation (Class B),Broadcasting,24.83,12.53
+Fox Corporation (Class A),Broadcasting,37.27,13.76
+Fox Corporation (Class B),Broadcasting,24.83,12.34
 Franklin Resources,Asset Management & Custody Banks,17.52,17.35
-Freeport-McMoRan,Copper,72.85,21.33
-Garmin,Consumer Electronics,55.39,27.61
-Gartner,IT Consulting & Other Services,11.77,13.36
-GE Aerospace,Aerospace & Defense,334.74,37.02
-GE HealthCare,Health Care Equipment,38.26,17.89
+Freeport-McMoRan,Copper,72.85,20.39
+Garmin,Consumer Electronics,55.39,26.87
+Gartner,IT Consulting & Other Services,11.77,13.24
+GE Aerospace,Aerospace & Defense,334.74,36.23
+GE HealthCare,Health Care Equipment,38.26,17.63
 GE Vernova,Heavy Electrical Equipment,194.62,19.3
-Gen Digital,Systems Software,18.08,15.47
+Gen Digital,Systems Software,18.08,15.31
 Generac,Electrical Components & Equipment,12.93,43.23
 General Dynamics,Aerospace & Defense,98.19,21.39
 General Motors,Automobile Manufacturers,71.87,18.64
 Globe Life,Life & Health Insurance,11.86,10.52
 GoDaddy,Internet Services & Infrastructure,12.5,14.18
 Goldman Sachs,Investment Banking & Brokerage,234.46,11.69
-Halliburton,Oil & Gas Equipment & Services,26.79,13.61
+Halliburton,Oil & Gas Equipment & Services,26.79,13.27
 Hartford (The),Property & Casualty Insurance,37.33,9.34
 Hasbro,Leisure Products,15.26,16.26
-HCA Healthcare,Health Care Facilities,104.65,16.62
+HCA Healthcare,Health Care Facilities,104.65,16.29
 Healthpeak Properties,Health Care REITs,15.22,38.81
 Henry Schein,Health Care Distributors,9.87,24.45
-Hershey Company (The),Packaged Foods & Meats,36.73,20.68
+Hershey Company (The),Packaged Foods & Meats,36.73,20.65
 Hewlett Packard Enterprise,"Technology Hardware, Storage & Peripherals",56.27,13.93
 Hilton Worldwide,"Hotels, Resorts & Cruise Lines",82.31,49.92
 Home Depot (The),Home Improvement Retail,361.37,25.15
@@ -208,43 +208,43 @@ Honeywell,Industrial Conglomerates,72.51,11.33
 Hormel Foods,Packaged Foods & Meats,12.5,36.65
 Host Hotels & Resorts,Hotel & Resort REITs,17.41,18.57
 Howmet Aerospace,Aerospace & Defense,86.46,42.63
-HP Inc.,"Technology Hardware, Storage & Peripherals",28.99,12.27
-Hubbell Incorporated,Industrial Machinery & Supplies & Components,22.93,25.46
+HP Inc.,"Technology Hardware, Storage & Peripherals",28.99,11.91
+Hubbell Incorporated,Industrial Machinery & Supplies & Components,22.93,25.15
 Humana,Managed Health Care,48.7,39.56
 Huntington Bancshares,Regional Banks,30.31,12.33
-Huntington Ingalls Industries,Aerospace & Defense,12.0,16.4
+Huntington Ingalls Industries,Aerospace & Defense,12.0,16.12
 IBM,IT Consulting & Other Services,234.47,21.17
 IDEX Corporation,Industrial Machinery & Supplies & Components,16.7,31.59
 Idexx Laboratories,Health Care Equipment,56.67,48.47
-Illinois Tool Works,Industrial Machinery & Supplies & Components,80.75,25.35
+Illinois Tool Works,Industrial Machinery & Supplies & Components,80.75,25.44
 Incyte,Biotechnology,25.0,62.57
-Ingersoll Rand,Industrial Machinery & Supplies & Components,32.68,24.11
+Ingersoll Rand,Industrial Machinery & Supplies & Components,32.68,23.58
 Insulet Corporation,Health Care Equipment,9.64,22.7
-Intercontinental Exchange,Financial Exchanges & Data,99.75,24.32
-Intuit,Application Software,71.65,16.52
+Intercontinental Exchange,Financial Exchanges & Data,99.75,24.22
+Intuit,Application Software,71.65,15.47
 Intuitive Surgical,Health Care Equipment,149.12,52.02
 Invitation Homes,Single-Family Residential REITs,16.11,24.43
-IQVIA,Life Sciences Tools & Services,41.1,30.34
+IQVIA,Life Sciences Tools & Services,41.1,30.56
 Iron Mountain,Other Specialized REITs,31.08,68.21
-J.B. Hunt,Cargo Ground Transportation,21.59,32.66
+J.B. Hunt,Cargo Ground Transportation,21.59,32.16
 J.M. Smucker Company (The),Packaged Foods & Meats,13.57,59.28
-Jabil,Electronic Manufacturing Services,24.29,24.2
+Jabil,Electronic Manufacturing Services,24.29,23.4
 Jack Henry & Associates,Transaction & Payment Processing Services,12.67,25.0
 Jacobs Solutions,Construction & Engineering,17.02,48.69
-Johnson & Johnson,Pharmaceuticals,663.24,41.81
+Johnson & Johnson,Pharmaceuticals,663.24,41.56
 Johnson Controls,Building Products,82.32,29.06
-JPMorgan Chase,Diversified Banks,857.66,13.55
+JPMorgan Chase,Diversified Banks,857.66,13.29
 Kenvue,Personal Care Products,37.11,21.94
-Keurig Dr Pepper,Soft Drinks & Non-alcoholic Beverages,50.61,31.94
-KeyCorp,Regional Banks,21.65,11.26
+Keurig Dr Pepper,Soft Drinks & Non-alcoholic Beverages,50.61,32.23
+KeyCorp,Regional Banks,21.65,11.08
 Keysight Technologies,Electronic Equipment & Instruments,47.36,28.77
 Kimberly-Clark,Household Products,66.96,20.82
 Kimco Realty,Retail REITs,17.3,24.33
-Kinder Morgan,Oil & Gas Storage & Transportation,71.44,19.8
+Kinder Morgan,Oil & Gas Storage & Transportation,71.44,19.55
 KKR,Asset Management & Custody Banks,87.94,28.09
 KLA Corporation,Semiconductor Materials & Equipment,183.54,30.69
-Kroger,Food Retail,40.96,38.53
-L3Harris,Aerospace & Defense,49.55,24.78
+Kroger,Food Retail,40.96,38.75
+L3Harris,Aerospace & Defense,49.55,24.39
 LabCorp,Health Care Services,30.08,30.36
 Lam Research,Semiconductor Materials & Equipment,240.7,28.72
 Lamb Weston,Packaged Foods & Meats,7.22,28.63
@@ -254,121 +254,121 @@ Lennar,Homebuilding,20.48,16.3
 Lilly (Eli),Pharmaceuticals,1240.26,45.19
 Linde plc,Industrial Gases,244.51,35.37
 LKQ Corporation,Distributors,5.01,19.47
-Lockheed Martin,Aerospace & Defense,139.96,21.52
-Loews Corporation,Multi-line Insurance,22.52,15.4
-Lowe's,Home Improvement Retail,132.67,19.84
-Lululemon Athletica,"Apparel, Accessories & Luxury Goods",12.51,8.89
+Lockheed Martin,Aerospace & Defense,139.96,21.28
+Loews Corporation,Multi-line Insurance,22.52,15.38
+Lowe's,Home Improvement Retail,132.67,19.77
+Lululemon Athletica,"Apparel, Accessories & Luxury Goods",12.51,8.85
 LyondellBasell,Specialty Chemicals,18.67,13.99
-M&T Bank,Regional Banks,31.11,11.33
-Marathon Petroleum,Oil & Gas Refining & Marketing,97.97,7.13
+M&T Bank,Regional Banks,31.11,11.26
+Marathon Petroleum,Oil & Gas Refining & Marketing,97.97,6.86
 MarketAxess,Financial Exchanges & Data,5.83,20.28
 Marriott International,"Hotels, Resorts & Cruise Lines",108.41,41.98
 Martin Marietta Materials,Construction Materials,38.59,40.49
 Masco,Building Products,16.82,18.92
 Mastercard,Transaction & Payment Processing Services,581.04,34.9
-Match Group,Interactive Media & Services,9.69,14.53
-McCormick & Company,Packaged Foods & Meats,13.36,8.98
-McDonald's,Restaurants,199.47,22.36
+Match Group,Interactive Media & Services,9.69,14.0
+McCormick & Company,Packaged Foods & Meats,13.36,9.01
+McDonald's,Restaurants,199.47,22.43
 McKesson Corporation,Health Care Distributors,124.19,27.74
 Medtronic,Health Care Equipment,122.04,23.44
 Meta Platforms,Interactive Media & Services,1607.77,20.75
 MetLife,Life & Health Insurance,63.52,13.21
 Mettler Toledo,Life Sciences Tools & Services,33.43,36.48
-MGM Resorts,Casinos & Gaming,8.93,13.57
+MGM Resorts,Casinos & Gaming,8.93,13.32
 Microchip Technology,Semiconductors,32.85,45.39
-Micron Technology,Semiconductors,734.25,8.7
+Micron Technology,Semiconductors,734.25,8.09
 Microsoft,Systems Software,3660.0,25.72
 Mid-America Apartment Communities,Multi-Family Residential REITs,13.97,35.6
 Mohawk Industries,Home Furnishings,8.97,18.13
-Molson Coors Beverage Company,Brewers,7.49,8.78
+Molson Coors Beverage Company,Brewers,7.49,8.92
 Mondelez International,Packaged Foods & Meats,85.79,21.38
 Monolithic Power Systems,Semiconductors,61.69,69.35
 Monster Beverage,Soft Drinks & Non-alcoholic Beverages,83.37,38.72
 Moody's Corporation,Financial Exchanges & Data,84.13,29.77
 Morgan Stanley,Investment Banking & Brokerage,267.09,13.55
-Motorola Solutions,Communications Equipment,90.08,43.83
+Motorola Solutions,Communications Equipment,90.08,43.52
 MSCI,Financial Exchanges & Data,45.57,33.71
 "Nasdaq, Inc.",Financial Exchanges & Data,60.57,29.82
-NetApp,"Technology Hardware, Storage & Peripherals",33.92,24.35
-Netflix,Movies & Entertainment,250.2,17.61
+NetApp,"Technology Hardware, Storage & Peripherals",33.92,23.27
+Netflix,Movies & Entertainment,250.2,17.16
 Newmont,Gold,111.06,12.4
-News Corp (Class A),Publishing,14.11,23.48
+News Corp (Class A),Publishing,14.1,23.48
 News Corp (Class B),Publishing,15.69,26.12
 NextEra Energy,Multi-Utilities,178.17,15.31
 "Nike, Inc.","Apparel, Accessories & Luxury Goods",55.43,17.94
 NiSource,Multi-Utilities,21.68,23.18
-Nordson Corporation,Industrial Machinery & Supplies & Components,18.06,32.81
+Nordson Corporation,Industrial Machinery & Supplies & Components,18.06,32.48
 Norfolk Southern Railway,Rail Transportation,73.54,27.44
 Northern Trust,Asset Management & Custody Banks,30.67,13.28
 Northrop Grumman,Aerospace & Defense,79.76,17.72
 Norwegian Cruise Line Holdings,"Hotels, Resorts & Cruise Lines",7.79,9.38
 NRG Energy,Independent Power Producers & Energy Traders,19.71,16.4
 Nucor,Steel,57.75,16.36
-Nvidia,Semiconductors,3633.88,16.16
-"NVR, Inc.",Homebuilding,15.97,16.68
+Nvidia,Semiconductors,3633.88,16.04
+"NVR, Inc.",Homebuilding,15.97,16.63
 NXP Semiconductors,Semiconductors,63.82,19.92
-O'Reilly Auto Parts,Automotive Retail,77.22,29.53
+O'Reilly Auto Parts,Automotive Retail,77.22,29.62
 Occidental Petroleum,Oil & Gas Exploration & Production,54.16,12.06
-Old Dominion,Cargo Ground Transportation,36.27,31.6
-Omnicom Group,Advertising,25.16,93.16
+Old Dominion,Cargo Ground Transportation,36.27,31.37
+Omnicom Group,Advertising,25.16,91.32
 ON Semiconductor,Semiconductors,25.79,38.74
 ONEOK,Oil & Gas Storage & Transportation,55.32,13.62
-Oracle Corporation,Application Software,334.0,16.79
+Oracle Corporation,Application Software,334.0,16.28
 Otis Worldwide,Industrial Machinery & Supplies & Components,30.27,19.78
-Paccar,Construction Machinery & Heavy Transportation Equipment,57.9,20.99
-Packaging Corporation of America,Paper & Plastic Packaging Products & Materials,22.38,30.98
+Paccar,Construction Machinery & Heavy Transportation Equipment,57.9,20.59
+Packaging Corporation of America,Paper & Plastic Packaging Products & Materials,22.38,30.45
 Paramount Global,Movies & Entertainment,0.0,0.0
-Parker Hannifin,Industrial Machinery & Supplies & Components,115.05,31.34
-Paychex,Human Resource & Employment Services,42.05,23.44
+Parker Hannifin,Industrial Machinery & Supplies & Components,115.05,30.84
+Paychex,Human Resource & Employment Services,42.05,23.53
 Paycom,Human Resource & Employment Services,11.06,23.48
 PayPal,Transaction & Payment Processing Services,49.13,11.29
-Pentair,Industrial Machinery & Supplies & Components,11.72,20.0
-PepsiCo,Soft Drinks & Non-alcoholic Beverages,197.05,18.19
+Pentair,Industrial Machinery & Supplies & Components,11.72,19.84
+PepsiCo,Soft Drinks & Non-alcoholic Beverages,197.05,18.1
 Pfizer,Pharmaceuticals,162.56,40.74
 PG&E Corporation,Multi-Utilities,31.78,10.69
-Philip Morris International,Tobacco,292.72,27.42
-Phillips 66,Oil & Gas Refining & Marketing,94.44,7.77
+Philip Morris International,Tobacco,292.72,26.91
+Phillips 66,Oil & Gas Refining & Marketing,94.44,7.57
 Pinnacle West,Multi-Utilities,12.45,19.31
 PNC Financial Services,Diversified Banks,88.36,11.86
-Pool Corporation,Distributors,7.79,20.02
+Pool Corporation,Distributors,7.79,19.96
 PPG Industries,Specialty Chemicals,27.59,17.54
 PPL Corporation,Electric Utilities,26.62,20.33
-Principal Financial Group,Life & Health Insurance,23.55,12.35
+Principal Financial Group,Life & Health Insurance,23.55,12.14
 Procter & Gamble,Personal Care Products,400.65,26.03
-Progressive Corporation,Property & Casualty Insurance,138.15,12.05
+Progressive Corporation,Property & Casualty Insurance,138.15,12.02
 Prologis,Industrial REITs,123.43,27.96
 Prudential Financial,Life & Health Insurance,41.87,11.12
-PTC Inc.,Application Software,21.46,22.04
+PTC Inc.,Application Software,21.46,21.95
 Public Service Enterprise Group,Electric Utilities,37.53,21.27
-Public Storage,Self-Storage REITs,63.19,35.56
+Public Storage,Self-Storage REITs,63.19,35.53
 PulteGroup,Homebuilding,24.76,14.37
 Qorvo,Semiconductors,10.07,26.49
 Qualcomm,Semiconductors,191.82,14.12
 Quanta Services,Construction & Engineering,87.48,52.54
 Quest Diagnostics,Health Care Services,28.97,26.22
 Ralph Lauren Corporation,"Apparel, Accessories & Luxury Goods",23.63,22.96
-Raymond James Financial,Investment Banking & Brokerage,31.56,13.87
+Raymond James Financial,Investment Banking & Brokerage,31.56,13.67
 Realty Income,Retail REITs,57.71,41.45
 Regency Centers,Retail REITs,14.17,27.16
 Regeneron Pharmaceuticals,Biotechnology,102.63,21.93
-Regions Financial Corporation,Regional Banks,23.85,11.02
+Regions Financial Corporation,Regional Banks,23.85,10.89
 Republic Services,Environmental & Facilities Services,77.15,35.08
-ResMed,Health Care Equipment,34.17,22.12
+ResMed,Health Care Equipment,34.17,22.37
 Revvity,Health Care Equipment,16.89,67.23
-Rockwell Automation,Electrical Components & Equipment,43.27,31.44
+Rockwell Automation,Electrical Components & Equipment,43.27,30.7
 "Rollins, Inc.",Environmental & Facilities Services,18.34,35.2
-Roper Technologies,Electronic Equipment & Instruments,47.98,19.18
+Roper Technologies,Electronic Equipment & Instruments,47.98,19.12
 Ross Stores,Apparel Retail,71.92,26.1
 Royal Caribbean Group,"Hotels, Resorts & Cruise Lines",84.35,18.66
 RTX Corporation,Aerospace & Defense,267.84,32.27
 S&P Global,Financial Exchanges & Data,133.71,27.55
 Salesforce,Application Software,163.13,18.13
-SBA Communications,Telecom Tower REITs,18.55,19.18
+SBA Communications,Telecom Tower REITs,18.55,18.88
 Schlumberger,Oil & Gas Equipment & Services,73.24,24.09
 Seagate Technology,"Technology Hardware, Storage & Peripherals",117.0,26.73
 Sempra,Multi-Utilities,51.71,16.93
 ServiceNow,Systems Software,96.32,66.76
-Sherwin-Williams,Specialty Chemicals,87.75,33.42
+Sherwin-Williams,Specialty Chemicals,87.75,33.2
 Simon Property Group,Retail REITs,89.06,16.99
 Skyworks Solutions,Semiconductors,20.35,76.02
 Smurfit WestRock,Paper & Plastic Packaging Products & Materials,22.86,48.43
@@ -376,73 +376,73 @@ Snap-on,Industrial Machinery & Supplies & Components,18.72,18.86
 Solventum,Health Care Technology,14.84,98.09
 Southern Company,Electric Utilities,110.65,21.7
 Southwest Airlines,Passenger Airlines,23.11,23.03
-Stanley Black & Decker,Industrial Machinery & Supplies & Components,16.49,19.88
+Stanley Black & Decker,Industrial Machinery & Supplies & Components,16.49,19.56
 Starbucks,Restaurants,124.04,49.23
 State Street Corporation,Asset Management & Custody Banks,44.81,13.46
 Steel Dynamics,Steel,31.57,16.4
 Steris,Health Care Equipment,25.36,30.98
 Stryker Corporation,Health Care Equipment,127.25,35.6
 Supermicro,"Technology Hardware, Storage & Peripherals",15.66,5.01
-Synchrony Financial,Consumer Finance,21.73,7.28
-Synopsys,Application Software,80.5,74.22
+Synchrony Financial,Consumer Finance,21.73,7.18
+Synopsys,Application Software,80.5,71.56
 Sysco,Food Distributors,41.01,22.16
 T-Mobile US,Wireless Telecommunication Services,180.28,16.41
-T. Rowe Price,Asset Management & Custody Banks,22.73,10.79
-"Tapestry, Inc.","Apparel, Accessories & Luxury Goods",25.16,16.46
+T. Rowe Price,Asset Management & Custody Banks,22.73,10.48
+"Tapestry, Inc.","Apparel, Accessories & Luxury Goods",25.16,16.65
 Targa Resources,Oil & Gas Storage & Transportation,60.19,24.83
 Target Corporation,Consumer Staples Merchandise Retail,77.86,15.98
 TE Connectivity,Electronic Manufacturing Services,62.45,19.68
 Teledyne Technologies,Electronic Equipment & Instruments,29.72,29.56
 Teleflex,Health Care Equipment,6.68,82.91
 Teradyne,Semiconductor Materials & Equipment,34.81,25.63
-Texas Instruments,Semiconductors,257.55,36.56
-Textron,Aerospace & Defense,13.91,14.77
+Texas Instruments,Semiconductors,257.55,35.06
+Textron,Aerospace & Defense,13.91,14.54
 Thermo Fisher Scientific,Life Sciences Tools & Services,253.08,36.03
 TJX Companies,Apparel Retail,158.14,26.09
-Tractor Supply,Other Specialty Retail,20.75,21.51
-Trane Technologies,Building Products,88.9,28.22
+Tractor Supply,Other Specialty Retail,20.75,21.74
+Trane Technologies,Building Products,88.9,28.05
 TransDigm Group,Aerospace & Defense,64.16,33.1
 Travelers Companies (The),Property & Casualty Insurance,83.47,10.71
-Truist Financial,Diversified Banks,58.13,12.5
-Tyler Technologies,Application Software,16.8,52.74
-Tyson Foods,Packaged Foods & Meats,21.77,49.38
-U.S. Bancorp,Diversified Banks,92.39,11.54
+Truist Financial,Diversified Banks,58.13,12.34
+Tyler Technologies,Application Software,16.8,52.48
+Tyson Foods,Packaged Foods & Meats,21.77,49.76
+U.S. Bancorp,Diversified Banks,92.39,11.4
 Uber,Passenger Ground Transportation,136.05,39.19
-"UDR, Inc.",Multi-Family Residential REITs,13.35,17.34
+"UDR, Inc.",Multi-Family Residential REITs,13.35,17.26
 Ulta Beauty,Other Specialty Retail,27.47,23.41
-Union Pacific Corporation,Rail Transportation,177.02,23.24
-United Airlines Holdings,Passenger Airlines,35.12,9.9
+Union Pacific Corporation,Rail Transportation,177.02,23.27
+United Airlines Holdings,Passenger Airlines,35.12,9.57
 United Parcel Service,Air Freight & Logistics,95.9,21.7
 United Rentals,Trading Companies & Distributors,64.54,22.94
-UnitedHealth Group,Managed Health Care,314.87,20.06
+UnitedHealth Group,Managed Health Care,314.87,19.76
 Universal Health Services,Health Care Facilities,11.12,8.08
 Valero Energy,Oil & Gas Refining & Marketing,91.86,7.49
 Veralto,Environmental & Facilities Services,29.19,29.64
 Verisign,Internet Services & Infrastructure,28.72,34.47
-Verisk Analytics,Research & Consulting Services,26.14,30.87
+Verisk Analytics,Research & Consulting Services,26.14,31.01
 Verizon,Integrated Telecommunication Services,197.03,12.13
 Vertex Pharmaceuticals,Biotechnology,135.53,34.4
 Vici Properties,Hotel & Resort REITs,27.66,11.63
 Visa Inc.,Transaction & Payment Processing Services,801.47,34.87
-Vistra Corp.,Electric Utilities,41.63,16.57
+Vistra Corp.,Electric Utilities,41.63,16.4
 Vulcan Materials Company,Construction Materials,37.87,34.92
 W. R. Berkley Corporation,Property & Casualty Insurance,29.46,16.77
 W. W. Grainger,Industrial Machinery & Supplies & Components,67.03,31.46
-Wabtec,Construction Machinery & Heavy Transportation Equipment,49.69,36.79
+Wabtec,Construction Machinery & Heavy Transportation Equipment,49.69,35.72
 Walmart,Consumer Staples Merchandise Retail,1059.46,48.24
 Walt Disney Company (The),Movies & Entertainment,217.33,22.6
-Waste Management,Environmental & Facilities Services,98.01,32.35
+Waste Management,Environmental & Facilities Services,98.01,32.43
 WEC Energy Group,Electric Utilities,39.18,21.65
-Wells Fargo,Diversified Banks,246.99,11.61
+Wells Fargo,Diversified Banks,246.99,11.41
 West Pharmaceutical Services,Health Care Supplies,25.51,41.1
-Western Digital,"Technology Hardware, Storage & Peripherals",109.34,10.27
+Western Digital,"Technology Hardware, Storage & Peripherals",109.34,9.58
 Weyerhaeuser,Timber REITs,15.0,33.06
 Williams Companies,Oil & Gas Storage & Transportation,83.93,26.43
-Willis Towers Watson,Insurance Brokers,33.18,22.1
+Willis Towers Watson,Insurance Brokers,33.18,21.65
 Wynn Resorts,Casinos & Gaming,9.17,25.25
 Xcel Energy,Multi-Utilities,52.29,18.99
 Xylem Inc.,Industrial Machinery & Supplies & Components,21.98,21.25
 Yum! Brands,Restaurants,44.79,13.44
-Zebra Technologies,Electronic Equipment & Instruments,15.61,26.78
+Zebra Technologies,Electronic Equipment & Instruments,15.61,25.74
 Zimmer Biomet,Health Care Equipment,20.9,27.89
 Zoetis,Pharmaceuticals,33.5,14.02
