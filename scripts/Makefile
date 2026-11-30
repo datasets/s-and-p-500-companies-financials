@@ -1,11 +1,12 @@
 all: valid.txt
 
-List_of_S%26P_500_companies.html:
-	curl -o List_of_S%26P_500_companies.html "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+# Always refetch the constituent list: it changes a few times a quarter.
+List_of_S%26P_500_companies.html: FORCE
+	curl -sSfL -A "DataHub core datasets (github.com/datasets/s-and-p-500-companies-financials)" -o List_of_S%26P_500_companies.html "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 
 ../data:
-	mkdir ../data    
-    
+	mkdir -p ../data
+
 ../data/constituents.csv: ../data List_of_S%26P_500_companies.html constituents.py
 	python constituents.py
 
@@ -19,4 +20,6 @@ valid.txt: ../data/constituents.csv ../data/constituents-financials.csv ../data/
 	python validate.py
 	echo "Datapackage is valid" > valid.txt
 
-.PHONY: all
+FORCE:
+
+.PHONY: all FORCE

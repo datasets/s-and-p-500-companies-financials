@@ -1,27 +1,24 @@
 <a className="gh-badge" href="https://datahub.io/core/s-and-p-500-companies-financials"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-List of companies in the S&P 500 (Standard and Poor's 500). The S&P 500 is a
-free-float, capitalization-weighted index of the top 500 publicly listed stocks
-in the US (top 500 by market cap). The dataset includes a list of all the
-stocks contained therein and associated key financials such as price, market
-capitalization, earnings, price/earnings ratio, price to book etc.
+Annual financials for each company in the S&P 500 (Standard and Poor's 500), from the companies' own 10-K filings with the US Securities and Exchange Commission. The S&P 500 is a free-float, capitalization-weighted index of about 500 large publicly listed US companies.
 
 ## Data
 
-Information on S&P 500 index used to be available on the [official S&P website][sp-home]
-but until they publish it back, Wikipedia is the best up-to-date and open data source.
-
-* Index listing - see `data/constituents.csv` extracted from Wikipedia's [List of S&P 500 companies][sp-list]
-* Constituent financials - see `data/constituents-financials.csv` (source via Yahoo Finance)
-* Scatter plot data - see `data/scatter-data.csv` (derived from `constituents-financials.csv`; companies with positive P/E ≤ 100, market cap in USD billions)
+* Company list: `data/constituents.csv`, extracted from Wikipedia's [List of S&P 500 companies][sp-list].
+* Financials: `data/constituents-financials.csv`, one row per company, from [SEC EDGAR][edgar] company facts (the XBRL data companies file with their reports): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and diluted share count, for the latest fiscal year with a 10-K.
+* Chart data: `data/scatter-data.csv`, revenue and net margin per company (derived from the financials).
 
 Notes:
 
-* In `constituents-financials.csv`, Market Cap and EBITDA are in raw USD (e.g. `83294183424` ≈ $83.3 billion). In `scatter-data.csv`, the `market_cap_b` column is in USD billions.
-* Some financial fields (e.g. Dividend Yield, Earnings/Share, Price/Book) may be absent for certain companies where Yahoo Finance does not report a value.
+* All amounts are in USD, as filed. `Fiscal Year End` says which year a row covers; fiscal years end in different months for different companies.
+* Companies tag the same item in different ways, so `Revenue Tag`, `Net Income Tag` and `Equity Tag` say where each figure came from. Revenue is the reported total (`Revenues`) where there is one, and otherwise, for most companies, revenue from contracts with customers (the line most companies use for total sales); for banks it is net interest income plus noninterest income, for utilities regulated and unregulated operating revenue, for brokers and card issuers total net revenue. Compare revenue across industries with care.
+* A blank means the figure was not found under the tags this dataset reads (for example operating income at most banks and insurers). Values are never estimated.
+* `Diluted Shares` is the weighted-average diluted share count for the fiscal year, the figure behind diluted EPS.
+* Companies with two listed share classes (GOOGL/GOOG, FOXA/FOX, NWSA/NWS) have one row per ticker with the same figures. Drop duplicates by `CIK` before adding up.
+* Market data (share prices, market capitalisation, P/E) is not included.
 
-[sp-home]: https://www.spindices.com/indices/equity/sp-500
 [sp-list]: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+[edgar]: https://www.sec.gov/search-filings/edgar-application-programming-interfaces
 
 *Note*: For aggregate S&P 500 data (dividends, earnings, etc), see the [Standard and Poor's 500 Dataset][shiller].
 
@@ -29,7 +26,11 @@ Notes:
 
 ### Preparation
 
-You can run the script yourself to update the data and publish them to GitHub: see [scripts README](https://github.com/datasets/s-and-p-500-companies-financials/blob/master/scripts/README.md).
+A GitHub Action runs weekly: it refreshes the company list from Wikipedia, then reads each company's facts from SEC EDGAR (at most a few requests a second, with a contact address, as SEC asks). To run it yourself, see the [scripts README](https://github.com/datasets/s-and-p-500-companies-financials/blob/main/scripts/README.md); set `SEC_USER_AGENT` to your own name and email first.
+
+## Changes
+
+* **December 2026:** the financials now come from companies' 10-K filings on SEC EDGAR and are updated weekly. The price-based columns (Price, Price/Earnings, Dividend Yield, Earnings/Share, 52 Week Low, 52 Week High, Market Cap, EBITDA, Price/Sales, Price/Book) are no longer included. The last version with them is commit [297cfd4](https://github.com/datasets/s-and-p-500-companies-financials/tree/297cfd4).
 
 ## General Financial Notes
 
@@ -42,7 +43,7 @@ interested in their finances and business. These are:
 
 ## License
 
-All data is licensed under the [Open Data Commons Public Domain Dedication and
+Financial figures come from SEC EDGAR; filings with the SEC are public. All data is licensed under the [Open Data Commons Public Domain Dedication and
 License][pddl]. All code is licensed under the MIT/BSD license.
 
 Note that while no credit is formally required, a link back or credit to [Rufus
