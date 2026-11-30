@@ -1,8 +1,13 @@
-name: Automated Workflow for s-and-p-500 dataset
+name: Update S&P 500 company financials
 
 on:
+  # Weekly: new 10-K filings and index changes are picked up within a week
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 6 * * 1'
+  push:
+    branches: [main]
+  # Build and validate pull requests without committing
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -12,12 +17,15 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env:
+      # SEC asks automated clients to name a contact: https://www.sec.gov/os/accessing-edgar-data
+      SEC_USER_AGENT: "DataHub core datasets datahub@datopian.com"
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
@@ -34,11 +42,17 @@ jobs:
           cd scripts
           make
 
+      - name: Show a sample
+        run: |
+          head -n 4 data/constituents-financials.csv
+          wc -l data/*.csv
+
       - name: Push and commit
+        if: github.ref == 'refs/heads/main'
         run: |
           git config --global user.email "actions@users.noreply.github.com"
           git config --global user.name "Automated commit"
-          git add .
+          git add data/ scripts/List_of_S%26P_500_companies.html scripts/valid.txt
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else

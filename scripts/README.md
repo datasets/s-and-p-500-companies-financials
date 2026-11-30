@@ -1,9 +1,8 @@
-These **Linux** scripts scrape data from Wikipedia page about S&P500, computes a datapackage augmented with yahoo webservices 
-then it publishes back on the very same git repository.
+These scripts read the S&P 500 company list from Wikipedia, add each company's annual financials from its 10-K filings on SEC EDGAR, build the datapackage and validate it.
 
-Data for `data/constituents-financials.csv` is parsed using yfinance library with the appropriate rate limiters.
+SEC asks automated clients to name a contact in the User-Agent. Set `SEC_USER_AGENT` (for example `"Your Name you@example.com"`) before running.
 
-They run with [github-actions](https://github.com/datasets/s-and-p-500-companies-financials/actions) every day or at each commit to update the data.
+They run with [GitHub Actions](https://github.com/datasets/s-and-p-500-companies-financials/actions) weekly and on each push to `main`.
 
 
 # Run the scripts

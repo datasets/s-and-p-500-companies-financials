@@ -5,29 +5,29 @@ def generate():
     rows = []
     with open("../data/constituents-financials.csv") as f:
         for row in csv.DictReader(f):
-            pe_raw = row.get("Price/Earnings", "")
-            cap_raw = row.get("Market Cap", "")
-            if not pe_raw or not cap_raw:
-                continue
             try:
-                pe = float(pe_raw)
-                cap = int(cap_raw)
-            except ValueError:
+                revenue = float(row["Revenue"])
+                net_income = float(row["Net Income"])
+            except (KeyError, ValueError):
                 continue
-            if pe <= 0 or pe > 100:
+            if revenue <= 0:
+                continue
+            margin = 100 * net_income / revenue
+            if not -100 <= margin <= 100:
                 continue
             rows.append(
                 {
                     "company": row["Name"],
                     "sector": row["Sector"],
-                    "market_cap_b": round(cap / 1e9, 2),
-                    "pe_ratio": round(pe, 2),
+                    "revenue_b": round(revenue / 1e9, 2),
+                    "net_margin_pct": round(margin, 1),
+                    "fiscal_year_end": row["Fiscal Year End"],
                 }
             )
 
     with open("../data/scatter-data.csv", "w", newline="") as f:
         writer = csv.DictWriter(
-            f, fieldnames=["company", "sector", "market_cap_b", "pe_ratio"]
+            f, fieldnames=["company", "sector", "revenue_b", "net_margin_pct", "fiscal_year_end"]
         )
         writer.writeheader()
         writer.writerows(rows)

@@ -1,7 +1,7 @@
 {
   "name": "s-and-p-500-companies-financials",
-  "title": "S&P 500 Companies with Financial Information",
-  "description": "S&P 500 (Standard and Poor's 500) index constituent companies with associated financial data. Includes stock price, market capitalisation, price/earnings ratio, dividend yield, earnings per share, and other key metrics. Constituent list is sourced from Wikipedia; financial data is sourced via Yahoo Finance.",
+  "title": "S&P 500 Company Financials from SEC Filings",
+  "description": "Annual financials for each company in the S&P 500, taken from the companies' own 10-K filings with the US Securities and Exchange Commission (SEC EDGAR XBRL data): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and shares outstanding, for the latest fiscal year filed. The list of companies is sourced from Wikipedia.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -16,31 +16,50 @@
       "path": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
     },
     {
-      "name": "yahoo-finance",
-      "title": "Yahoo Finance (via yfinance)",
-      "path": "https://finance.yahoo.com"
+      "name": "sec-edgar",
+      "title": "SEC EDGAR company facts (XBRL financial data from 10-K filings)",
+      "path": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
     }
   ],
   "views": [
     {
-      "name": "market-cap-vs-pe",
-      "title": "S&P 500: Market Cap vs. P/E Ratio by Sector",
-      "description": "Each dot represents an S&P 500 company, plotted by its price-to-earnings ratio (x) against market capitalisation in billions of USD (y). Companies with negative P/E (unprofitable) and extreme outliers (P/E > 100) are excluded. Technology companies tend to command high valuations relative to earnings; financials cluster at lower multiples.",
-      "resources": ["scatter-data"],
+      "name": "revenue-vs-net-margin",
+      "title": "Revenue vs. Net Profit Margin",
+      "description": "Each dot is a company, plotted by its revenue for the latest fiscal year (x, log scale, USD billions) against net income as a share of revenue (y). Figures come from each company's 10-K filing with the SEC.",
+      "resources": [
+        "scatter-data"
+      ],
       "specType": "plot",
       "spec": {
         "height": 460,
-        "marginLeft": 65,
-        "x": { "label": "Price/Earnings Ratio", "grid": true },
-        "y": { "label": "Market Cap (USD Billions)", "grid": true },
-        "color": { "legend": true },
+        "marginLeft": 55,
+        "x": {
+          "label": "Revenue (USD billions, log scale)",
+          "type": "log",
+          "grid": true
+        },
+        "y": {
+          "label": "Net margin (%)",
+          "grid": true
+        },
         "marks": [
           {
+            "type": "ruleY",
+            "y": 0
+          },
+          {
             "type": "dot",
-            "x": "pe_ratio", "y": "market_cap_b",
-            "fill": "sector", "stroke": "sector",
-            "fillOpacity": 0.6, "r": 4, "tip": true,
-            "channels": {"Company": "company"}
+            "x": "revenue_b",
+            "y": "net_margin_pct",
+            "fill": "steelblue",
+            "fillOpacity": 0.6,
+            "r": 4,
+            "tip": true,
+            "channels": {
+              "Company": "company",
+              "Sector": "sector",
+              "Fiscal year end": "fiscal_year_end"
+            }
           }
         ]
       }
@@ -50,7 +69,7 @@
     {
       "name": "scatter-data",
       "path": "data/scatter-data.csv",
-      "description": "Filtered view of S&P 500 constituents for scatter plot visualisation: companies with positive P/E ratios below 100, with market capitalisation expressed in USD billions.",
+      "description": "Companies with positive revenue and a net margin between -100% and 100%, for the revenue vs net margin chart. Derived from constituents-financials.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
@@ -58,22 +77,27 @@
           {
             "name": "company",
             "type": "string",
-            "description": "Full company name"
+            "description": "Company name"
           },
           {
             "name": "sector",
             "type": "string",
-            "description": "GICS sector classification"
+            "description": "GICS sub-industry"
           },
           {
-            "name": "market_cap_b",
+            "name": "revenue_b",
             "type": "number",
-            "description": "Market capitalisation in USD billions"
+            "description": "Revenue for the latest fiscal year, in USD billions"
           },
           {
-            "name": "pe_ratio",
+            "name": "net_margin_pct",
             "type": "number",
-            "description": "Trailing price-to-earnings ratio"
+            "description": "Net income as a percentage of revenue"
+          },
+          {
+            "name": "fiscal_year_end",
+            "type": "date",
+            "description": "End of the fiscal year"
           }
         ]
       }
@@ -107,80 +131,95 @@
     {
       "name": "constituents-financials",
       "path": "data/constituents-financials.csv",
-      "description": "S&P 500 constituent companies with key financial metrics sourced via Yahoo Finance, including stock price, market capitalisation, earnings, dividends, and valuation ratios.",
+      "description": "One row per S&P 500 constituent with annual financials from its latest 10-K filing (SEC EDGAR XBRL). Values are in USD; blanks mean the company did not report that item under the tags used.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
         "fields": [
           {
             "name": "Symbol",
-            "description": "Stock ticker symbol (e.g. AAPL)",
-            "type": "string"
+            "type": "string",
+            "description": "Stock ticker symbol (e.g. AAPL)"
           },
           {
             "name": "Name",
-            "description": "Full company name",
-            "type": "string"
+            "type": "string",
+            "description": "Company name"
           },
           {
             "name": "Sector",
-            "description": "GICS sector classification",
-            "type": "string"
+            "type": "string",
+            "description": "GICS sub-industry, as listed on Wikipedia"
           },
           {
-            "name": "Price",
-            "description": "Current stock price in USD",
-            "type": "number"
+            "name": "CIK",
+            "type": "string",
+            "description": "SEC Central Index Key, 10 digits with leading zeros. Blank if the ticker could not be matched in SEC's ticker list"
           },
           {
-            "name": "Price/Earnings",
-            "description": "Trailing twelve-month price-to-earnings ratio",
-            "type": "number"
+            "name": "Fiscal Year End",
+            "type": "date",
+            "description": "End of the latest fiscal year for which the company filed a 10-K. All financial columns below are for this year"
           },
           {
-            "name": "Dividend Yield",
-            "description": "Annual dividend yield as a decimal (e.g. 0.02 = 2%)",
-            "type": "number"
+            "name": "Revenue",
+            "type": "number",
+            "description": "Total revenue for the fiscal year, in USD, as reported under the tag in Revenue Tag"
           },
           {
-            "name": "Earnings/Share",
-            "description": "Trailing twelve-month earnings per share in USD",
-            "type": "number"
+            "name": "Revenue Tag",
+            "type": "string",
+            "description": "US-GAAP XBRL tag the revenue figure came from. Companies report revenue under different tags, so compare across companies with care (banks and insurers especially)"
           },
           {
-            "name": "52 Week Low",
-            "description": "Lowest stock price over the trailing 52 weeks in USD",
-            "type": "number"
+            "name": "Operating Income",
+            "type": "number",
+            "description": "Operating income (loss) for the fiscal year, in USD (US-GAAP OperatingIncomeLoss). Blank where not reported, which is common for banks and insurers"
           },
           {
-            "name": "52 Week High",
-            "description": "Highest stock price over the trailing 52 weeks in USD",
-            "type": "number"
+            "name": "Net Income",
+            "type": "number",
+            "description": "Net income (loss) attributable to the company for the fiscal year, in USD (US-GAAP NetIncomeLoss)"
           },
           {
-            "name": "Market Cap",
-            "description": "Market capitalisation in raw USD (e.g. 83294183424 ≈ $83.3 billion)",
-            "type": "integer"
+            "name": "EPS Diluted",
+            "type": "number",
+            "description": "Diluted earnings per share for the fiscal year, in USD"
           },
           {
-            "name": "EBITDA",
-            "description": "Earnings before interest, taxes, depreciation, and amortisation in raw USD",
-            "type": "integer"
+            "name": "Total Assets",
+            "type": "number",
+            "description": "Total assets at the fiscal year end, in USD"
           },
           {
-            "name": "Price/Sales",
-            "description": "Price-to-sales ratio (trailing 12 months)",
-            "type": "number"
+            "name": "Stockholders Equity",
+            "type": "number",
+            "description": "Total stockholders' equity at the fiscal year end, in USD"
           },
           {
-            "name": "Price/Book",
-            "description": "Price-to-book ratio",
-            "type": "number"
+            "name": "Operating Cash Flow",
+            "type": "number",
+            "description": "Net cash provided by (used in) operating activities for the fiscal year, in USD"
+          },
+          {
+            "name": "Shares Outstanding",
+            "type": "integer",
+            "description": "Common shares outstanding from the cover page of the latest 10-K or 10-Q, summed across share classes"
+          },
+          {
+            "name": "Shares Outstanding Date",
+            "type": "date",
+            "description": "Date the shares outstanding figure refers to"
+          },
+          {
+            "name": "10-K Filed",
+            "type": "date",
+            "description": "Filing date of the 10-K the figures come from"
           },
           {
             "name": "SEC Filings",
-            "description": "URL to the company's EDGAR filing page on SEC.gov",
-            "type": "string"
+            "type": "string",
+            "description": "URL of the company's 10-K filings on SEC EDGAR"
           }
         ]
       }
