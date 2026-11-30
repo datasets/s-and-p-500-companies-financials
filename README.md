@@ -43,11 +43,10 @@ interested in their finances and business. These are:
 
 ## License
 
-Financial figures come from SEC EDGAR; filings with the SEC are public. All data is licensed under the [Open Data Commons Public Domain Dedication and
-License][pddl]. All code is licensed under the MIT/BSD license.
+The financial figures come from filings with the SEC, which are public. The company list (symbol, name and sector) is derived from Wikipedia, whose text is available under the [Creative Commons Attribution-ShareAlike 4.0 License][ccbysa], so the dataset as a whole is licensed under the same terms. When you reuse it, credit Wikipedia's "List of S&P 500 companies" and SEC EDGAR. All code is licensed under the MIT/BSD license.
 
-Note that while no credit is formally required, a link back or credit to [Rufus
-Pollock](https://rufuspollock.com/) and the [Open Knowledge Foundation][okfn] is much appreciated.
+[ccbysa]: https://creativecommons.org/licenses/by-sa/4.0/
 
-[pddl]: http://opendatacommons.org/licenses/pddl/1.0/
-[okfn]: https://okfn.org/
+## Trademark
+
+S&P 500® is a trademark of S&P Dow Jones Indices LLC. DataHub is not affiliated with, sponsored by or endorsed by S&P Dow Jones Indices LLC.

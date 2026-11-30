@@ -4,9 +4,9 @@
   "description": "Annual financials for each company in the S&P 500, taken from the companies' own 10-K filings with the US Securities and Exchange Commission (SEC EDGAR XBRL data): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and diluted share count, for the latest fiscal year filed. The list of companies is sourced from Wikipedia.",
   "licenses": [
     {
-      "name": "ODC-PDDL-1.0",
-      "path": "http://opendatacommons.org/licenses/pddl/",
-      "title": "Open Data Commons Public Domain Dedication and License v1.0"
+      "name": "CC-BY-SA-4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Creative Commons Attribution-ShareAlike 4.0"
     }
   ],
   "sources": [
