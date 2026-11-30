@@ -5,7 +5,7 @@ Annual financials for each company in the S&P 500 (Standard and Poor's 500), fro
 ## Data
 
 * Company list: `data/constituents.csv`, extracted from Wikipedia's [List of S&P 500 companies][sp-list].
-* Financials: `data/constituents-financials.csv`, one row per company, from [SEC EDGAR][edgar] company facts (the XBRL data companies file with their reports): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and shares outstanding, for the latest fiscal year with a 10-K.
+* Financials: `data/constituents-financials.csv`, one row per company, from [SEC EDGAR][edgar] company facts (the XBRL data companies file with their reports): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and diluted share count, for the latest fiscal year with a 10-K.
 * Chart data: `data/scatter-data.csv`, revenue and net margin per company (derived from the financials).
 
 Notes:
@@ -13,7 +13,7 @@ Notes:
 * All amounts are in USD, as filed. `Fiscal Year End` says which year a row covers; fiscal years end in different months for different companies.
 * Companies report revenue under different XBRL tags; `Revenue Tag` says which one was used. Banks and insurers report revenue and operating income differently from other companies, so compare them with care.
 * A blank means the company did not report that item under the tags used. Values are never estimated.
-* `Shares Outstanding` comes from the cover page of the latest 10-K or 10-Q and is summed across share classes.
+* `Diluted Shares` is the weighted-average diluted share count for the fiscal year, the figure behind diluted EPS.
 * Market data (share prices, market capitalisation, P/E) is not included.
 
 [sp-list]: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies

@@ -2,9 +2,8 @@
 
 For each company: find its latest 10-K fiscal year, then read revenue, operating
 income, net income, diluted EPS, total assets, stockholders' equity and
-operating cash flow reported for that fiscal year, plus the latest shares
-outstanding from the cover page. Values not reported under the tags below stay
-blank.
+operating cash flow and diluted weighted-average shares reported for that
+fiscal year. Values not reported under the tags below stay blank.
 
 SEC asks automated clients to declare a contact in the User-Agent and to stay
 under 10 requests a second: https://www.sec.gov/os/accessing-edgar-data
@@ -44,6 +43,7 @@ FLOW_TAGS = {
         "NetCashProvidedByUsedInOperatingActivities",
         "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
     ],
+    "Diluted Shares": ["WeightedAverageNumberOfDilutedSharesOutstanding"],
 }
 INSTANT_TAGS = {
     "Total Assets": ["Assets"],
@@ -67,8 +67,7 @@ FIELDS = [
     "Total Assets",
     "Stockholders Equity",
     "Operating Cash Flow",
-    "Shares Outstanding",
-    "Shares Outstanding Date",
+    "Diluted Shares",
     "10-K Filed",
     "SEC Filings",
 ]
@@ -125,16 +124,6 @@ def value_at(gaap, tags, end, flow: bool):
     return None, None, None
 
 
-def shares_outstanding(facts):
-    entries = facts.get("dei", {}).get("EntityCommonStockSharesOutstanding", {}).get("units", {}).get("shares", [])
-    if not entries:
-        return None, None
-    latest = max(entries, key=lambda f: (f["filed"], f["end"]))
-    # Companies with several share classes report one entry per class in the same filing.
-    same = [f["val"] for f in entries if f["accn"] == latest["accn"] and f["end"] == latest["end"]]
-    return sum(same), latest["end"]
-
-
 def company_row(symbol, name, sector, cik):
     row = dict.fromkeys(FIELDS, "")
     row.update({"Symbol": symbol, "Name": name, "Sector": sector})
@@ -175,10 +164,6 @@ def company_row(symbol, name, sector, cik):
             filed.append(f)
         filed = [f for f in filed if f]
         row["10-K Filed"] = min(filed) if filed else ""
-
-    shares, shares_date = shares_outstanding(facts)
-    if shares is not None:
-        row["Shares Outstanding"], row["Shares Outstanding Date"] = shares, shares_date
     return row
 
 

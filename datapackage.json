@@ -1,7 +1,7 @@
 {
   "name": "s-and-p-500-companies-financials",
   "title": "S&P 500 Company Financials from SEC Filings",
-  "description": "Annual financials for each company in the S&P 500, taken from the companies' own 10-K filings with the US Securities and Exchange Commission (SEC EDGAR XBRL data): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and shares outstanding, for the latest fiscal year filed. The list of companies is sourced from Wikipedia.",
+  "description": "Annual financials for each company in the S&P 500, taken from the companies' own 10-K filings with the US Securities and Exchange Commission (SEC EDGAR XBRL data): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and diluted share count, for the latest fiscal year filed. The list of companies is sourced from Wikipedia.",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -202,14 +202,9 @@
             "description": "Net cash provided by (used in) operating activities for the fiscal year, in USD"
           },
           {
-            "name": "Shares Outstanding",
-            "type": "integer",
-            "description": "Common shares outstanding from the cover page of the latest 10-K or 10-Q, summed across share classes"
-          },
-          {
-            "name": "Shares Outstanding Date",
-            "type": "date",
-            "description": "Date the shares outstanding figure refers to"
+            "name": "Diluted Shares",
+            "type": "number",
+            "description": "Weighted-average diluted shares outstanding for the fiscal year (the share count behind diluted EPS). Blank where not reported without share-class detail, e.g. Berkshire Hathaway"
           },
           {
             "name": "10-K Filed",
