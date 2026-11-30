@@ -11,7 +11,7 @@ Annual financials for each company in the S&P 500 (Standard and Poor's 500), fro
 Notes:
 
 * All amounts are in USD, as filed. `Fiscal Year End` says which year a row covers; fiscal years end in different months for different companies.
-* Companies tag the same item in different ways, so `Revenue Tag`, `Net Income Tag` and `Equity Tag` say where each figure came from. Revenue is the reported total (`Revenues`) where there is one; for banks it is net interest income plus noninterest income, for utilities regulated and unregulated operating revenue, for brokers and card issuers total net revenue. Compare revenue across industries with care.
+* Companies tag the same item in different ways, so `Revenue Tag`, `Net Income Tag` and `Equity Tag` say where each figure came from. Revenue is the reported total (`Revenues`) where there is one, and otherwise, for most companies, revenue from contracts with customers (the line most companies use for total sales); for banks it is net interest income plus noninterest income, for utilities regulated and unregulated operating revenue, for brokers and card issuers total net revenue. Compare revenue across industries with care.
 * A blank means the figure was not found under the tags this dataset reads (for example operating income at most banks and insurers). Values are never estimated.
 * `Diluted Shares` is the weighted-average diluted share count for the fiscal year, the figure behind diluted EPS.
 * Companies with two listed share classes (GOOGL/GOOG, FOXA/FOX, NWSA/NWS) have one row per ticker with the same figures. Drop duplicates by `CIK` before adding up.

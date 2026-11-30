@@ -17,12 +17,12 @@ Install the required python libraries :
 
 You can also work on a [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/) .
 
-## Make the package and publish it
-The purpose of the project is to compute the datapackage, to test it and to publish it to a git repository :
+## Build and validate the package
+Build the data and the datapackage, then validate them:
 
 	make
 
-## Only make the package locally and test it
-If you work on the code, you might want to skip to publish step :
+## Only validate
+To re-run validation on data that is already built:
 
 	make valid.txt

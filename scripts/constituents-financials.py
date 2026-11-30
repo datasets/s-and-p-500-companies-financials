@@ -38,6 +38,18 @@ PREDECESSOR_CIK = {
     "XOM": 34088,  # Exxon Mobil Corp; ticker now maps to ExxonMobil Holdings Corp
 }
 
+# Companies whose `Revenues` tag is not their total revenue: their contract
+# revenue equals the total in their income statement (checked against the
+# filings, revenue = gross profit + cost of revenue).
+REVENUE_TAG_OVERRIDE = {
+    "NTAP": "RevenueFromContractWithCustomerExcludingAssessedTax",  # NetApp
+    "ARES": "RevenueFromContractWithCustomerExcludingAssessedTax",  # Ares Management
+}
+
+# Checked: `Revenues` is the total even though contract revenue is larger
+# (revenue = operating income + costs and expenses in the filing).
+REVENUES_CHECKED = {"WMB"}
+
 USD = ("USD",)
 USD_PER_SHARE = ("USD/shares",)
 SHARES = ("shares",)
@@ -88,7 +100,7 @@ EQUITY_TAGS = [
 # A diluted share count below this is a scaling error in the filing (e.g. a
 # count reported in millions); it is left blank rather than corrected.
 MIN_SHARES = 1_000_000
-STALE_DAYS = 548  # about 18 months
+STALE_DAYS = 470  # about 15 months: a fiscal year plus the 90-day filing window, plus slack
 
 FIELDS = [
     "Symbol",
@@ -181,8 +193,12 @@ def first_at(gaap, tags, end, units, flow: bool):
     return None, None, None
 
 
-def revenue_at(gaap, end):
+def revenue_at(gaap, end, symbol=None):
     """(value, tag description, filed dates) for total revenue, or Nones."""
+    if symbol in REVENUE_TAG_OVERRIDE:
+        val, tag, filed = first_at(gaap, [REVENUE_TAG_OVERRIDE[symbol]], end, USD, flow=True)
+        if val is not None:
+            return val, tag, [filed]
     val, tag, filed = first_at(gaap, REVENUE_TOTAL_TAGS, end, USD, flow=True)
     if val is not None:
         return val, tag, [filed]
@@ -246,10 +262,13 @@ def company_row(symbol, name, sector, cik, warnings):
     row["Fiscal Year End"] = fy_end
     filed = []
 
-    val, tag, f = revenue_at(gaap, fy_end)
+    val, tag, f = revenue_at(gaap, fy_end, symbol)
     if val is not None:
         row["Revenue"], row["Revenue Tag"] = val, tag
     filed += f
+    contract = fact_at(gaap, REVENUE_FALLBACK_TAGS[0], end=fy_end, units=USD, flow=True)
+    if tag == "Revenues" and symbol not in REVENUES_CHECKED and contract and contract["val"] > 1.02 * val:
+        warnings.append(f"{symbol}: contract revenue {contract['val']:,} exceeds Revenues {val:,}; check which is the total")
 
     val, tag, f = net_income_at(gaap, fy_end)
     if val is not None:
@@ -287,6 +306,9 @@ def company_row(symbol, name, sector, cik, warnings):
 def main():
     with open("../data/constituents.csv", newline="") as f:
         constituents = list(csv.DictReader(f))
+
+    if not 480 <= len(constituents) <= 520:
+        sys.exit(f"{len(constituents)} constituents read from Wikipedia; expected about 500")
 
     tickers = get_json(TICKERS_URL)
     time.sleep(PAUSE)
