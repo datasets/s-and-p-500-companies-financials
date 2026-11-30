@@ -23,7 +23,6 @@ GOOG,Alphabet Inc. (Class C),Interactive Media & Services
 MO,Altria,Tobacco
 AMZN,Amazon,Broadline Retail
 AMCR,Amcor,Paper & Plastic Packaging Products & Materials
-AMTM,Amentum,Diversified Support Services
 AEE,Ameren,Multi-Utilities
 AEP,American Electric Power,Electric Utilities
 AXP,American Express,Consumer Finance
@@ -35,14 +34,16 @@ AME,Ametek,Electrical Components & Equipment
 AMGN,Amgen,Biotechnology
 APH,Amphenol,Electronic Components
 ADI,Analog Devices,Semiconductors
-ANSS,Ansys,Application Software
-AON,Aon,Insurance Brokers
+AON,Aon plc,Insurance Brokers
 APA,APA Corporation,Oil & Gas Exploration & Production
+APO,Apollo Global Management,Asset Management & Custody Banks
 AAPL,Apple Inc.,"Technology Hardware, Storage & Peripherals"
 AMAT,Applied Materials,Semiconductor Materials & Equipment
+APP,AppLovin,Advertising
 APTV,Aptiv,Automotive Parts & Equipment
 ACGL,Arch Capital Group,Property & Casualty Insurance
 ADM,Archer Daniels Midland,Agricultural Products & Services
+ARES,Ares Management,Asset Management & Custody Banks
 ANET,Arista Networks,Communications Equipment
 AJG,Arthur J. Gallagher & Co.,Insurance Brokers
 AIZ,Assurant,Multi-line Insurance
@@ -51,7 +52,6 @@ ATO,Atmos Energy,Gas Utilities
 ADSK,Autodesk,Application Software
 ADP,Automatic Data Processing,Human Resource & Employment Services
 AZO,AutoZone,Automotive Retail
-AVB,AvalonBay Communities,Multi-Family Residential REITs
 AVY,Avery Dennison,Paper & Plastic Packaging Products & Materials
 AXON,Axon Enterprise,Aerospace & Defense
 BKR,Baker Hughes,Oil & Gas Equipment & Services
@@ -65,35 +65,32 @@ TECH,Bio-Techne,Life Sciences Tools & Services
 BIIB,Biogen,Biotechnology
 BLK,BlackRock,Asset Management & Custody Banks
 BX,Blackstone Inc.,Asset Management & Custody Banks
-BK,BNY Mellon,Asset Management & Custody Banks
+XYZ,"Block, Inc.",Transaction & Payment Processing Services
+BE,Bloom Energy,Electrical Components & Equipment
+BNY,BNY Mellon,Asset Management & Custody Banks
 BA,Boeing,Aerospace & Defense
 BKNG,Booking Holdings,"Hotels, Resorts & Cruise Lines"
-BWA,BorgWarner,Automotive Parts & Equipment
 BSX,Boston Scientific,Health Care Equipment
 BMY,Bristol Myers Squibb,Pharmaceuticals
 AVGO,Broadcom,Semiconductors
 BR,Broadridge Financial Solutions,Data Processing & Outsourced Services
 BRO,Brown & Brown,Insurance Brokers
 BF.B,Brown–Forman,Distillers & Vintners
-BLDR,Builders FirstSource,Building Products
 BG,Bunge Global,Agricultural Products & Services
 BXP,"BXP, Inc.",Office REITs
 CHRW,C.H. Robinson,Air Freight & Logistics
 CDNS,Cadence Design Systems,Application Software
-CZR,Caesars Entertainment,Casinos & Gaming
 CPT,Camden Property Trust,Multi-Family Residential REITs
-CPB,Campbell Soup Company,Packaged Foods & Meats
 COF,Capital One,Consumer Finance
 CAH,Cardinal Health,Health Care Distributors
-KMX,CarMax,Automotive Retail
-CCL,Carnival,"Hotels, Resorts & Cruise Lines"
+CCL,Carnival Corporation,"Hotels, Resorts & Cruise Lines"
 CARR,Carrier Global,Building Products
-CTLT,Catalent,Pharmaceuticals
+CVNA,Carvana,Automotive Retail
+CASY,Casey's,Food Retail
 CAT,Caterpillar Inc.,Construction Machinery & Heavy Transportation Equipment
 CBOE,Cboe Global Markets,Financial Exchanges & Data
 CBRE,CBRE Group,Real Estate Services
-CDW,CDW,Technology Distributors
-CE,Celanese,Specialty Chemicals
+CDW,CDW Corporation,Technology Distributors
 COR,Cencora,Health Care Distributors
 CNC,Centene Corporation,Managed Health Care
 CNP,CenterPoint Energy,Multi-Utilities
@@ -105,6 +102,7 @@ CVX,Chevron Corporation,Integrated Oil & Gas
 CMG,Chipotle Mexican Grill,Restaurants
 CB,Chubb Limited,Property & Casualty Insurance
 CHD,Church & Dwight,Household Products
+CIEN,Ciena,Communications Equipment
 CI,Cigna,Health Care Services
 CINF,Cincinnati Financial,Property & Casualty Insurance
 CTAS,Cintas,Diversified Support Services
@@ -116,9 +114,11 @@ CME,CME Group,Financial Exchanges & Data
 CMS,CMS Energy,Multi-Utilities
 KO,Coca-Cola Company (The),Soft Drinks & Non-alcoholic Beverages
 CTSH,Cognizant,IT Consulting & Other Services
+COHR,Coherent Corp.,Electronic Components
+COIN,Coinbase,Financial Exchanges & Data
 CL,Colgate-Palmolive,Household Products
 CMCSA,Comcast,Cable & Satellite
-CAG,Conagra Brands,Packaged Foods & Meats
+FIX,Comfort Systems USA,Construction & Engineering
 COP,ConocoPhillips,Oil & Gas Exploration & Production
 ED,Consolidated Edison,Multi-Utilities
 STZ,Constellation Brands,Distillers & Vintners
@@ -127,10 +127,9 @@ COO,Cooper Companies (The),Health Care Supplies
 CPRT,Copart,Diversified Support Services
 GLW,Corning Inc.,Electronic Components
 CPAY,Corpay,Transaction & Payment Processing Services
-CTVA,Corteva,Fertilizers & Agricultural Chemicals
 CSGP,CoStar Group,Real Estate Services
 COST,Costco,Consumer Staples Merchandise Retail
-CTRA,Coterra,Oil & Gas Exploration & Production
+CRH,CRH plc,Construction Materials
 CRWD,CrowdStrike,Systems Software
 CCI,Crown Castle,Telecom Tower REITs
 CSX,CSX Corporation,Rail Transportation
@@ -139,8 +138,8 @@ CVS,CVS Health,Health Care Services
 DHI,D. R. Horton,Homebuilding
 DHR,Danaher Corporation,Life Sciences Tools & Services
 DRI,Darden Restaurants,Restaurants
+DDOG,Datadog,Application Software
 DVA,DaVita,Health Care Services
-DAY,Dayforce,Human Resource & Employment Services
 DECK,Deckers Brands,Footwear
 DE,Deere & Company,Agricultural & Farm Machinery
 DELL,Dell Technologies,"Technology Hardware, Storage & Peripherals"
@@ -149,40 +148,39 @@ DVN,Devon Energy,Oil & Gas Exploration & Production
 DXCM,Dexcom,Health Care Equipment
 FANG,Diamondback Energy,Oil & Gas Exploration & Production
 DLR,Digital Realty,Data Center REITs
-DFS,Discover Financial,Consumer Finance
 DG,Dollar General,Consumer Staples Merchandise Retail
 DLTR,Dollar Tree,Consumer Staples Merchandise Retail
 D,Dominion Energy,Multi-Utilities
 DPZ,Domino's,Restaurants
+DASH,DoorDash,Specialized Consumer Services
 DOV,Dover Corporation,Industrial Machinery & Supplies & Components
 DOW,Dow Inc.,Commodity Chemicals
 DTE,DTE Energy,Multi-Utilities
 DUK,Duke Energy,Electric Utilities
-DD,DuPont,Specialty Chemicals
-EMN,Eastman Chemical Company,Specialty Chemicals
+DD,DuPont,Industrial Conglomerates
 ETN,Eaton Corporation,Electrical Components & Equipment
-EBAY,eBay,Broadline Retail
+EBAY,eBay Inc.,Broadline Retail
+ECHO,EchoStar,Wireless Telecommunication Services
 ECL,Ecolab,Specialty Chemicals
 EIX,Edison International,Electric Utilities
 EW,Edwards Lifesciences,Health Care Equipment
-EA,Electronic Arts,Interactive Home Entertainment
 ELV,Elevance Health,Managed Health Care
+EME,Emcor,Construction & Engineering
 EMR,Emerson Electric,Electrical Components & Equipment
-ENPH,Enphase Energy,Semiconductor Materials & Equipment
 ETR,Entergy,Electric Utilities
 EOG,EOG Resources,Oil & Gas Exploration & Production
-EPAM,EPAM Systems,IT Consulting & Other Services
 EQT,EQT Corporation,Oil & Gas Exploration & Production
 EFX,Equifax,Research & Consulting Services
 EQIX,Equinix,Data Center REITs
-EQR,Equity Residential,Multi-Family Residential REITs
 ERIE,Erie Indemnity,Insurance Brokers
 ESS,Essex Property Trust,Multi-Family Residential REITs
 EL,Estée Lauder Companies (The),Personal Care Products
 EG,Everest Group,Reinsurance
 EVRG,Evergy,Electric Utilities
+P,Everpure,"Technology Hardware, Storage & Peripherals"
 ES,Eversource Energy,Electric Utilities
 EXC,Exelon,Electric Utilities
+EXE,Expand Energy,Oil & Gas Exploration & Production
 EXPE,Expedia Group,"Hotels, Resorts & Cruise Lines"
 EXPD,Expeditors International,Air Freight & Logistics
 EXR,Extra Space Storage,Self-Storage REITs
@@ -193,12 +191,14 @@ FICO,Fair Isaac,Application Software
 FAST,Fastenal,Trading Companies & Distributors
 FRT,Federal Realty Investment Trust,Retail REITs
 FDX,FedEx,Air Freight & Logistics
+FDXF,FedEx Freight,Cargo Ground Transportation
+FERG,Ferguson Enterprises,Trading Companies & Distributors
 FIS,Fidelity National Information Services,Transaction & Payment Processing Services
 FITB,Fifth Third Bancorp,Regional Banks
 FSLR,First Solar,Semiconductors
 FE,FirstEnergy,Electric Utilities
-FI,Fiserv,Transaction & Payment Processing Services
-FMC,FMC Corporation,Fertilizers & Agricultural Chemicals
+FISV,Fiserv,Transaction & Payment Processing Services
+FLEX,Flex Ltd.,Electronic Manufacturing Services
 F,Ford Motor Company,Automobile Manufacturers
 FTNT,Fortinet,Systems Software
 FTV,Fortive,Industrial Machinery & Supplies & Components
@@ -212,7 +212,7 @@ GE,GE Aerospace,Aerospace & Defense
 GEHC,GE HealthCare,Health Care Equipment
 GEV,GE Vernova,Heavy Electrical Equipment
 GEN,Gen Digital,Systems Software
-GNRC,Generac,Electrical Components & Equipment
+GNRC,Generac,Heavy Electrical Equipment
 GD,General Dynamics,Aerospace & Defense
 GIS,General Mills,Packaged Foods & Meats
 GM,General Motors,Automobile Manufacturers
@@ -229,12 +229,11 @@ HCA,HCA Healthcare,Health Care Facilities
 DOC,Healthpeak Properties,Health Care REITs
 HSIC,Henry Schein,Health Care Distributors
 HSY,Hershey Company (The),Packaged Foods & Meats
-HES,Hess Corporation,Integrated Oil & Gas
 HPE,Hewlett Packard Enterprise,"Technology Hardware, Storage & Peripherals"
 HLT,Hilton Worldwide,"Hotels, Resorts & Cruise Lines"
-HOLX,Hologic,Health Care Equipment
 HD,Home Depot (The),Home Improvement Retail
-HON,Honeywell,Industrial Conglomerates
+HONA,Honeywell Aerospace,Aerospace & Defense
+HON,Honeywell Technologies,Industrial Conglomerates
 HRL,Hormel Foods,Packaged Foods & Meats
 HST,Host Hotels & Resorts,Hotel & Resort REITs
 HWM,Howmet Aerospace,Aerospace & Defense
@@ -247,14 +246,15 @@ IBM,IBM,IT Consulting & Other Services
 IEX,IDEX Corporation,Industrial Machinery & Supplies & Components
 IDXX,Idexx Laboratories,Health Care Equipment
 ITW,Illinois Tool Works,Industrial Machinery & Supplies & Components
+ILMN,"Illumina, Inc.",Life Sciences Tools & Services
 INCY,Incyte,Biotechnology
 IR,Ingersoll Rand,Industrial Machinery & Supplies & Components
 PODD,Insulet Corporation,Health Care Equipment
 INTC,Intel,Semiconductors
+IBKR,Interactive Brokers,Investment Banking & Brokerage
 ICE,Intercontinental Exchange,Financial Exchanges & Data
 IFF,International Flavors & Fragrances,Specialty Chemicals
 IP,International Paper,Paper & Plastic Packaging Products & Materials
-IPG,Interpublic Group of Companies (The),Advertising
 INTU,Intuit,Application Software
 ISRG,Intuitive Surgical,Health Care Equipment
 IVZ,Invesco,Asset Management & Custody Banks
@@ -269,48 +269,43 @@ J,Jacobs Solutions,Construction & Engineering
 JNJ,Johnson & Johnson,Pharmaceuticals
 JCI,Johnson Controls,Building Products
 JPM,JPMorgan Chase,Diversified Banks
-JNPR,Juniper Networks,Communications Equipment
-K,Kellanova,Packaged Foods & Meats
-KVUE,Kenvue,Personal Care Products
 KDP,Keurig Dr Pepper,Soft Drinks & Non-alcoholic Beverages
 KEY,KeyCorp,Regional Banks
 KEYS,Keysight Technologies,Electronic Equipment & Instruments
 KMB,Kimberly-Clark,Household Products
 KIM,Kimco Realty,Retail REITs
 KMI,Kinder Morgan,Oil & Gas Storage & Transportation
-KKR,KKR,Asset Management & Custody Banks
+KKR,KKR & Co.,Asset Management & Custody Banks
 KLAC,KLA Corporation,Semiconductor Materials & Equipment
 KHC,Kraft Heinz,Packaged Foods & Meats
 KR,Kroger,Food Retail
 LHX,L3Harris,Aerospace & Defense
-LH,LabCorp,Health Care Services
+LH,Labcorp,Health Care Services
 LRCX,Lam Research,Semiconductor Materials & Equipment
-LW,Lamb Weston,Packaged Foods & Meats
 LVS,Las Vegas Sands,Casinos & Gaming
 LDOS,Leidos,Diversified Support Services
 LEN,Lennar,Homebuilding
+LII,Lennox International,Building Products
 LLY,Lilly (Eli),Pharmaceuticals
 LIN,Linde plc,Industrial Gases
 LYV,Live Nation Entertainment,Movies & Entertainment
-LKQ,LKQ Corporation,Distributors
 LMT,Lockheed Martin,Aerospace & Defense
 L,Loews Corporation,Multi-line Insurance
 LOW,Lowe's,Home Improvement Retail
 LULU,Lululemon Athletica,"Apparel, Accessories & Luxury Goods"
+LITE,Lumentum,Communications Equipment
 LYB,LyondellBasell,Specialty Chemicals
 MTB,M&T Bank,Regional Banks
-MRO,Marathon Oil,Oil & Gas Exploration & Production
 MPC,Marathon Petroleum,Oil & Gas Refining & Marketing
-MKTX,MarketAxess,Financial Exchanges & Data
 MAR,Marriott International,"Hotels, Resorts & Cruise Lines"
-MMC,Marsh McLennan,Insurance Brokers
+MRSH,Marsh McLennan,Insurance Brokers
 MLM,Martin Marietta Materials,Construction Materials
+MRVL,Marvell Technology,Semiconductors
 MAS,Masco,Building Products
 MA,Mastercard,Transaction & Payment Processing Services
-MTCH,Match Group,Interactive Media & Services
 MKC,McCormick & Company,Packaged Foods & Meats
 MCD,McDonald's,Restaurants
-MCK,McKesson Corporation,Health Care Distributors
+MCK,McKesson,Health Care Distributors
 MDT,Medtronic,Health Care Equipment
 MRK,Merck & Co.,Pharmaceuticals
 META,Meta Platforms,Interactive Media & Services
@@ -322,9 +317,6 @@ MU,Micron Technology,Semiconductors
 MSFT,Microsoft,Systems Software
 MAA,Mid-America Apartment Communities,Multi-Family Residential REITs
 MRNA,Moderna,Biotechnology
-MHK,Mohawk Industries,Home Furnishings
-MOH,Molina Healthcare,Managed Health Care
-TAP,Molson Coors Beverage Company,Brewers
 MDLZ,Mondelez International,Packaged Foods & Meats
 MPWR,Monolithic Power Systems,Semiconductors
 MNST,Monster Beverage,Soft Drinks & Non-alcoholic Beverages
@@ -343,7 +335,7 @@ NEE,NextEra Energy,Multi-Utilities
 NKE,"Nike, Inc.","Apparel, Accessories & Luxury Goods"
 NI,NiSource,Multi-Utilities
 NDSN,Nordson Corporation,Industrial Machinery & Supplies & Components
-NSC,Norfolk Southern Railway,Rail Transportation
+NSC,Norfolk Southern,Rail Transportation
 NTRS,Northern Trust,Asset Management & Custody Banks
 NOC,Northrop Grumman,Aerospace & Defense
 NCLH,Norwegian Cruise Line Holdings,"Hotels, Resorts & Cruise Lines"
@@ -352,22 +344,21 @@ NUE,Nucor,Steel
 NVDA,Nvidia,Semiconductors
 NVR,"NVR, Inc.",Homebuilding
 NXPI,NXP Semiconductors,Semiconductors
-ORLY,O'Reilly Auto Parts,Automotive Retail
+ORLY,O'Reilly Automotive,Automotive Retail
 OXY,Occidental Petroleum,Oil & Gas Exploration & Production
+OKTA,"Okta, Inc.",Application Software
 ODFL,Old Dominion,Cargo Ground Transportation
 OMC,Omnicom Group,Advertising
 ON,ON Semiconductor,Semiconductors
-OKE,ONEOK,Oil & Gas Storage & Transportation
+OKE,Oneok,Oil & Gas Storage & Transportation
 ORCL,Oracle Corporation,Application Software
 OTIS,Otis Worldwide,Industrial Machinery & Supplies & Components
 PCAR,Paccar,Construction Machinery & Heavy Transportation Equipment
 PKG,Packaging Corporation of America,Paper & Plastic Packaging Products & Materials
-PLTR,Palantir Technologies,Internet Services & Infrastructure
+PLTR,Palantir Technologies,Application Software
 PANW,Palo Alto Networks,Systems Software
-PARA,Paramount Global,Movies & Entertainment
 PH,Parker Hannifin,Industrial Machinery & Supplies & Components
 PAYX,Paychex,Human Resource & Employment Services
-PAYC,Paycom,Human Resource & Employment Services
 PYPL,PayPal,Transaction & Payment Processing Services
 PNR,Pentair,Industrial Machinery & Supplies & Components
 PEP,PepsiCo,Soft Drinks & Non-alcoholic Beverages
@@ -375,9 +366,8 @@ PFE,Pfizer,Pharmaceuticals
 PCG,PG&E Corporation,Multi-Utilities
 PM,Philip Morris International,Tobacco
 PSX,Phillips 66,Oil & Gas Refining & Marketing
-PNW,Pinnacle West,Multi-Utilities
+PNW,Pinnacle West Capital,Multi-Utilities
 PNC,PNC Financial Services,Diversified Banks
-POOL,Pool Corporation,Distributors
 PPG,PPG Industries,Specialty Chemicals
 PPL,PPL Corporation,Electric Utilities
 PFG,Principal Financial Group,Life & Health Insurance
@@ -389,19 +379,21 @@ PTC,PTC Inc.,Application Software
 PEG,Public Service Enterprise Group,Electric Utilities
 PSA,Public Storage,Self-Storage REITs
 PHM,PulteGroup,Homebuilding
-QRVO,Qorvo,Semiconductors
+Q,Qnity Electronics,Semiconductor Materials & Equipment
 QCOM,Qualcomm,Semiconductors
 PWR,Quanta Services,Construction & Engineering
 DGX,Quest Diagnostics,Health Care Services
 RL,Ralph Lauren Corporation,"Apparel, Accessories & Luxury Goods"
 RJF,Raymond James Financial,Investment Banking & Brokerage
 O,Realty Income,Retail REITs
+RDDT,Reddit,Interactive Media & Services
 REG,Regency Centers,Retail REITs
 REGN,Regeneron Pharmaceuticals,Biotechnology
 RF,Regions Financial Corporation,Regional Banks
 RSG,Republic Services,Environmental & Facilities Services
 RMD,ResMed,Health Care Equipment
 RVTY,Revvity,Health Care Equipment
+HOOD,Robinhood Markets,Investment Banking & Brokerage
 ROK,Rockwell Automation,Electrical Components & Equipment
 ROL,"Rollins, Inc.",Environmental & Facilities Services
 ROP,Roper Technologies,Electronic Equipment & Instruments
@@ -410,6 +402,7 @@ RCL,Royal Caribbean Group,"Hotels, Resorts & Cruise Lines"
 RTX,RTX Corporation,Aerospace & Defense
 SPGI,S&P Global,Financial Exchanges & Data
 CRM,Salesforce,Application Software
+SNDK,Sandisk,"Technology Hardware, Storage & Peripherals"
 SBAC,SBA Communications,Telecom Tower REITs
 SLB,Schlumberger,Oil & Gas Equipment & Services
 STX,Seagate Technology,"Technology Hardware, Storage & Peripherals"
@@ -417,8 +410,9 @@ SRE,Sempra,Multi-Utilities
 NOW,ServiceNow,Systems Software
 SHW,Sherwin-Williams,Specialty Chemicals
 SPG,Simon Property Group,Retail REITs
+SKYD,Skydance,Movies & Entertainment
 SWKS,Skyworks Solutions,Semiconductors
-SW,Smurfit WestRock,Paper & Plastic Packaging Products & Materials
+SW,Smurfit Westrock,Paper & Plastic Packaging Products & Materials
 SNA,Snap-on,Industrial Machinery & Supplies & Components
 SOLV,Solventum,Health Care Technology
 SO,Southern Company,Electric Utilities
@@ -441,19 +435,21 @@ TRGP,Targa Resources,Oil & Gas Storage & Transportation
 TGT,Target Corporation,Consumer Staples Merchandise Retail
 TEL,TE Connectivity,Electronic Manufacturing Services
 TDY,Teledyne Technologies,Electronic Equipment & Instruments
-TFX,Teleflex,Health Care Equipment
 TER,Teradyne,Semiconductor Materials & Equipment
 TSLA,"Tesla, Inc.",Automobile Manufacturers
 TXN,Texas Instruments,Semiconductors
+TPL,Texas Pacific Land Corporation,Oil & Gas Exploration & Production
 TXT,Textron,Aerospace & Defense
 TMO,Thermo Fisher Scientific,Life Sciences Tools & Services
 TJX,TJX Companies,Apparel Retail
+TKO,TKO Group Holdings,Movies & Entertainment
 TSCO,Tractor Supply,Other Specialty Retail
 TT,Trane Technologies,Building Products
 TDG,TransDigm Group,Aerospace & Defense
 TRV,Travelers Companies (The),Property & Casualty Insurance
-TRMB,Trimble Inc.,Electronic Equipment & Instruments
+TRMB,Trimble Inc.,Application Software
 TFC,Truist Financial,Diversified Banks
+TWLO,Twilio,Systems Software
 TYL,Tyler Technologies,Application Software
 TSN,Tyson Foods,Packaged Foods & Meats
 USB,U.S. Bancorp,Diversified Banks
@@ -467,24 +463,26 @@ URI,United Rentals,Trading Companies & Distributors
 UNH,UnitedHealth Group,Managed Health Care
 UHS,Universal Health Services,Health Care Facilities
 VLO,Valero Energy,Oil & Gas Refining & Marketing
+VEEV,Veeva Systems,Health Care Technology
 VTR,Ventas,Health Care REITs
 VLTO,Veralto,Environmental & Facilities Services
 VRSN,Verisign,Internet Services & Infrastructure
 VRSK,Verisk Analytics,Research & Consulting Services
 VZ,Verizon,Integrated Telecommunication Services
 VRTX,Vertex Pharmaceuticals,Biotechnology
+VRT,Vertiv,Electrical Components & Equipment
 VTRS,Viatris,Pharmaceuticals
 VICI,Vici Properties,Hotel & Resort REITs
 V,Visa Inc.,Transaction & Payment Processing Services
 VST,Vistra Corp.,Electric Utilities
+VMRK,Vivmark Residential,Multi-Family Residential REITs
 VMC,Vulcan Materials Company,Construction Materials
+VYLR,Vylor,Agricultural Products & Services
 WRB,W. R. Berkley Corporation,Property & Casualty Insurance
 GWW,W. W. Grainger,Industrial Machinery & Supplies & Components
 WAB,Wabtec,Construction Machinery & Heavy Transportation Equipment
-WBA,Walgreens Boots Alliance,Drug Retail
 WMT,Walmart,Consumer Staples Merchandise Retail
 DIS,Walt Disney Company (The),Movies & Entertainment
-WBD,Warner Bros. Discovery,Broadcasting
 WM,Waste Management,Environmental & Facilities Services
 WAT,Waters Corporation,Life Sciences Tools & Services
 WEC,WEC Energy Group,Electric Utilities
@@ -494,7 +492,9 @@ WST,West Pharmaceutical Services,Health Care Supplies
 WDC,Western Digital,"Technology Hardware, Storage & Peripherals"
 WY,Weyerhaeuser,Timber REITs
 WMB,Williams Companies,Oil & Gas Storage & Transportation
+WSM,"Williams-Sonoma, Inc.",Homefurnishing Retail
 WTW,Willis Towers Watson,Insurance Brokers
+WDAY,"Workday, Inc.",Application Software
 WYNN,Wynn Resorts,Casinos & Gaming
 XEL,Xcel Energy,Multi-Utilities
 XYL,Xylem Inc.,Industrial Machinery & Supplies & Components

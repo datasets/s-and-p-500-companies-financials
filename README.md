@@ -11,9 +11,10 @@ Annual financials for each company in the S&P 500 (Standard and Poor's 500), fro
 Notes:
 
 * All amounts are in USD, as filed. `Fiscal Year End` says which year a row covers; fiscal years end in different months for different companies.
-* Companies report revenue under different XBRL tags; `Revenue Tag` says which one was used. Banks and insurers report revenue and operating income differently from other companies, so compare them with care.
-* A blank means the company did not report that item under the tags used. Values are never estimated.
+* Companies tag the same item in different ways, so `Revenue Tag`, `Net Income Tag` and `Equity Tag` say where each figure came from. Revenue is the reported total (`Revenues`) where there is one; for banks it is net interest income plus noninterest income, for utilities regulated and unregulated operating revenue, for brokers and card issuers total net revenue. Compare revenue across industries with care.
+* A blank means the figure was not found under the tags this dataset reads (for example operating income at most banks and insurers). Values are never estimated.
 * `Diluted Shares` is the weighted-average diluted share count for the fiscal year, the figure behind diluted EPS.
+* Companies with two listed share classes (GOOGL/GOOG, FOXA/FOX, NWSA/NWS) have one row per ticker with the same figures. Drop duplicates by `CIK` before adding up.
 * Market data (share prices, market capitalisation, P/E) is not included.
 
 [sp-list]: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
@@ -26,6 +27,10 @@ Notes:
 ### Preparation
 
 A GitHub Action runs weekly: it refreshes the company list from Wikipedia, then reads each company's facts from SEC EDGAR (at most a few requests a second, with a contact address, as SEC asks). To run it yourself, see the [scripts README](https://github.com/datasets/s-and-p-500-companies-financials/blob/main/scripts/README.md); set `SEC_USER_AGENT` to your own name and email first.
+
+## Changes
+
+* **December 2026:** the financials now come from companies' 10-K filings on SEC EDGAR and are updated weekly. The price-based columns (Price, Price/Earnings, Dividend Yield, Earnings/Share, 52 Week Low, 52 Week High, Market Cap, EBITDA, Price/Sales, Price/Book) are no longer included. The last version with them is commit [297cfd4](https://github.com/datasets/s-and-p-500-companies-financials/tree/297cfd4).
 
 ## General Financial Notes
 

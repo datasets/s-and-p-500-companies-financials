@@ -105,7 +105,7 @@
     {
       "name": "constituents",
       "path": "data/constituents.csv",
-      "description": "List of all S&P 500 index constituents with ticker symbol, company name, and GICS sector, sourced from Wikipedia.",
+      "description": "List of all S&P 500 index constituents with ticker symbol, company name and GICS sub-industry, sourced from Wikipedia.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
@@ -122,7 +122,7 @@
           },
           {
             "name": "Sector",
-            "description": "GICS sector classification",
+            "description": "GICS sub-industry, as listed on Wikipedia",
             "type": "string"
           }
         ]
@@ -131,7 +131,7 @@
     {
       "name": "constituents-financials",
       "path": "data/constituents-financials.csv",
-      "description": "One row per S&P 500 constituent with annual financials from its latest 10-K filing (SEC EDGAR XBRL). Values are in USD; blanks mean the company did not report that item under the tags used.",
+      "description": "One row per S&P 500 constituent with annual financials from its latest 10-K filing (SEC EDGAR XBRL). Values are in USD as filed. A blank means the figure was not found under the XBRL tags this dataset reads; values are never estimated. Companies with more than one listed share class (e.g. GOOGL and GOOG) appear once per ticker with the same figures, so drop duplicates by CIK before summing.",
       "format": "csv",
       "mediatype": "text/csv",
       "schema": {
@@ -159,17 +159,17 @@
           {
             "name": "Fiscal Year End",
             "type": "date",
-            "description": "End of the latest fiscal year for which the company filed a 10-K. All financial columns below are for this year"
+            "description": "End of the latest full fiscal year (340 to 380 days) reported in a 10-K. All financial columns are for this year. A company that changed its fiscal year or reported a split year may show an earlier year"
           },
           {
             "name": "Revenue",
             "type": "number",
-            "description": "Total revenue for the fiscal year, in USD, as reported under the tag in Revenue Tag"
+            "description": "Total revenue for the fiscal year, in USD. Taken from the tag in Revenue Tag: Revenues where reported; otherwise total net revenue (brokers, card issuers), regulated and unregulated operating revenue (utilities), net interest income plus noninterest income (banks), or the largest of contract revenue and lease income"
           },
           {
             "name": "Revenue Tag",
             "type": "string",
-            "description": "US-GAAP XBRL tag the revenue figure came from. Companies report revenue under different tags, so compare across companies with care (banks and insurers especially)"
+            "description": "US-GAAP XBRL tag(s) the revenue figure came from. 'InterestIncomeExpenseNet + NoninterestIncome' means the two reported figures were added. Revenue definitions differ by industry, so compare across industries with care"
           },
           {
             "name": "Operating Income",
@@ -179,7 +179,12 @@
           {
             "name": "Net Income",
             "type": "number",
-            "description": "Net income (loss) attributable to the company for the fiscal year, in USD (US-GAAP NetIncomeLoss)"
+            "description": "Net income (loss) attributable to the company for the fiscal year, in USD. See Net Income Tag for how it was read"
+          },
+          {
+            "name": "Net Income Tag",
+            "type": "string",
+            "description": "US-GAAP XBRL tag(s) the net income figure came from: NetIncomeLoss; or ProfitLoss minus NetIncomeLossAttributableToNoncontrollingInterest; or ProfitLoss where no non-controlling interest is reported; or NetIncomeLossAvailableToCommonStockholdersBasic"
           },
           {
             "name": "EPS Diluted",
@@ -194,7 +199,12 @@
           {
             "name": "Stockholders Equity",
             "type": "number",
-            "description": "Total stockholders' equity at the fiscal year end, in USD"
+            "description": "Total stockholders' equity at the fiscal year end, in USD. Excludes non-controlling interests unless Equity Tag says otherwise"
+          },
+          {
+            "name": "Equity Tag",
+            "type": "string",
+            "description": "US-GAAP XBRL tag the equity figure came from. StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest means the figure includes non-controlling interests, because the company did not report equity without them"
           },
           {
             "name": "Operating Cash Flow",
@@ -204,12 +214,12 @@
           {
             "name": "Diluted Shares",
             "type": "number",
-            "description": "Weighted-average diluted shares outstanding for the fiscal year (the share count behind diluted EPS). Blank where not reported without share-class detail, e.g. Berkshire Hathaway"
+            "description": "Weighted-average diluted shares outstanding for the fiscal year (the share count behind diluted EPS). Blank where not reported without share-class detail (e.g. Berkshire Hathaway), or where the filed value is below 1 million and so is a scaling error in the filing"
           },
           {
             "name": "10-K Filed",
             "type": "date",
-            "description": "Filing date of the 10-K the figures come from"
+            "description": "Earliest filing date among the facts used in the row: normally the date of the 10-K for this fiscal year"
           },
           {
             "name": "SEC Filings",
