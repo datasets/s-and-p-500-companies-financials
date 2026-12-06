@@ -52,6 +52,8 @@ jobs:
           head -n 4 data/constituents-financials.csv
           wc -l data/*.csv
 
+      - uses: datasets/datapressr/.github/actions/data-gate@main
+
       - name: Push and commit
         if: github.ref == 'refs/heads/main'
         run: |
