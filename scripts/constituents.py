@@ -8,7 +8,8 @@ datadir = join('..', 'data')
 
 if not exists(datadir):
     mkdir(datadir)
-source_page = open('List_of_S%26P_500_companies.html').read()
+with open('List_of_S%26P_500_companies.html', encoding='utf-8') as f:
+    source_page = f.read()
 soup = BeautifulSoup(source_page, 'html.parser')
 table = soup.find("table", { "id" : "constituents" })
 
@@ -32,7 +33,7 @@ for row in rows:
 header = ['Symbol', 'Name', 'Sector']
 records.sort(key=lambda s: s[1].lower())
 
-with open('../data/constituents.csv', 'w', newline='') as f:
+with open('../data/constituents.csv', 'w', encoding='utf-8', newline='') as f:
     writer = csv.writer(f)
     writer.writerow(header)
     writer.writerows(records) 

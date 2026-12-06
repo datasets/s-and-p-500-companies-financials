@@ -3,7 +3,7 @@ import csv
 
 def generate():
     rows = []
-    with open("../data/constituents-financials.csv") as f:
+    with open("../data/constituents-financials.csv", encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
             try:
                 revenue = float(row["Revenue"])
@@ -25,7 +25,7 @@ def generate():
                 }
             )
 
-    with open("../data/scatter-data.csv", "w", newline="") as f:
+    with open("../data/scatter-data.csv", "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(
             f, fieldnames=["company", "sector", "revenue_b", "net_margin_pct", "fiscal_year_end"]
         )

@@ -304,7 +304,7 @@ def company_row(symbol, name, sector, cik, warnings):
 
 
 def main():
-    with open("../data/constituents.csv", newline="") as f:
+    with open("../data/constituents.csv", encoding="utf-8", newline="") as f:
         constituents = list(csv.DictReader(f))
 
     if not 480 <= len(constituents) <= 520:
@@ -324,7 +324,7 @@ def main():
         if i % 50 == 0:
             print(f"{i}/{len(constituents)}")
 
-    with open("../data/constituents-financials.csv", "w", newline="") as f:
+    with open("../data/constituents-financials.csv", "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
