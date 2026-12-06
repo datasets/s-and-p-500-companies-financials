@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
   "name": "s-and-p-500-companies-financials",
   "title": "S&P 500 Company Financials from SEC Filings",
   "description": "Annual financials for each company in the S&P 500, taken from the companies' own 10-K filings with the US Securities and Exchange Commission (SEC EDGAR XBRL data): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and diluted share count, for the latest fiscal year filed. The list of companies is sourced from Wikipedia.",
