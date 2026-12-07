@@ -6,7 +6,6 @@ ABBV,AbbVie,Biotechnology
 ACN,Accenture,IT Consulting & Other Services
 ADBE,Adobe Inc.,Application Software
 AMD,Advanced Micro Devices,Semiconductors
-AES,AES Corporation,Independent Power Producers & Energy Traders
 AFL,Aflac,Life & Health Insurance
 A,Agilent Technologies,Life Sciences Tools & Services
 APD,Air Products,Industrial Gases
@@ -61,7 +60,6 @@ BAX,Baxter International,Health Care Equipment
 BDX,Becton Dickinson,Health Care Equipment
 BRK.B,Berkshire Hathaway,Multi-Sector Holdings
 BBY,Best Buy,Computer & Electronics Retail
-TECH,Bio-Techne,Life Sciences Tools & Services
 BIIB,Biogen,Biotechnology
 BLK,BlackRock,Asset Management & Custody Banks
 BX,Blackstone Inc.,Asset Management & Custody Banks
@@ -394,6 +392,7 @@ RSG,Republic Services,Environmental & Facilities Services
 RMD,ResMed,Health Care Equipment
 RVTY,Revvity,Health Care Equipment
 HOOD,Robinhood Markets,Investment Banking & Brokerage
+RKT,Rocket Companies,Commercial & Residential Mortgage Finance
 ROK,Rockwell Automation,Electrical Components & Equipment
 ROL,"Rollins, Inc.",Environmental & Facilities Services
 ROP,Roper Technologies,Electronic Equipment & Instruments
@@ -408,6 +407,7 @@ SLB,Schlumberger,Oil & Gas Equipment & Services
 STX,Seagate Technology,"Technology Hardware, Storage & Peripherals"
 SRE,Sempra,Multi-Utilities
 NOW,ServiceNow,Systems Software
+SN,SharkNinja,Household Appliances
 SHW,Sherwin-Williams,Specialty Chemicals
 SPG,Simon Property Group,Retail REITs
 SKYD,Skydance,Movies & Entertainment
