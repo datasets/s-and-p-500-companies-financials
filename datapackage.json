@@ -131,7 +131,8 @@
             "type": "nominal",
             "sort": {
               "field": "net_income",
-              "order": "descending"
+              "order": "descending",
+              "op": "max"
             },
             "axis": {
               "title": null,
