@@ -38,13 +38,17 @@
         "height": 320,
         "transform": [
           {
-            "filter": "isValid(datum['Net Income'])"
+            "calculate": "toNumber(datum['Net Income'])",
+            "as": "ni_num"
+          },
+          {
+            "filter": "isValid(datum.ni_num) && isFinite(datum.ni_num)"
           },
           {
             "aggregate": [
               {
                 "op": "max",
-                "field": "Net Income",
+                "field": "ni_num",
                 "as": "net_income"
               },
               {
