@@ -94,23 +94,6 @@
               "color": "#111827"
             },
             "encoding": {
-              "y": {
-                "field": "Company",
-                "type": "nominal",
-                "sort": "-x",
-                "axis": {
-                  "title": null,
-                  "labelLimit": 220
-                }
-              },
-              "x": {
-                "field": "Net income ($bn)",
-                "type": "quantitative",
-                "axis": {
-                  "title": "Net income, latest year (US$ billion)",
-                  "format": ",d"
-                }
-              },
               "tooltip": [
                 {
                   "field": "Company",
@@ -132,21 +115,34 @@
               "color": "#111827"
             },
             "encoding": {
-              "y": {
-                "field": "Company",
-                "type": "nominal",
-                "sort": "-x"
-              },
-              "x": {
-                "field": "Net income ($bn)",
-                "type": "quantitative"
-              },
               "text": {
                 "field": "label"
               }
             }
           }
-        ]
+        ],
+        "encoding": {
+          "y": {
+            "field": "Company",
+            "type": "nominal",
+            "sort": {
+              "field": "net_income",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null,
+              "labelLimit": 220
+            }
+          },
+          "x": {
+            "field": "Net income ($bn)",
+            "type": "quantitative",
+            "axis": {
+              "title": "Net income, latest year (US$ billion)",
+              "format": ",d"
+            }
+          }
+        }
       }
     },
     {
