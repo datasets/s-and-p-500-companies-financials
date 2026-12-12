@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/s-and-p-500-companies-financials"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Annual financials for each company in the S&P 500 (Standard and Poor's 500), from the companies' own 10-K filings with the US Securities and Exchange Commission. The S&P 500 is a free-float, capitalization-weighted index of about 500 large publicly listed US companies.
+S&P 500 companies made about $2.3 trillion in profit in their latest financial year, 13 cents on every dollar of revenue, and ten of them made nearly two-fifths of it. Revenue, profit, assets, cash flow and earnings per share for every company in the index, from their annual 10-K filings with the US Securities and Exchange Commission. The S&P 500 is a free-float, capitalization-weighted index of about 500 large publicly listed US companies.
 
 ## Data
 

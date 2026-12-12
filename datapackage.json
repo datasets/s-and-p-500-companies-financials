@@ -1,8 +1,12 @@
 {
-  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "name": "s-and-p-500-companies-financials",
   "title": "S&P 500 Company Financials from SEC Filings",
-  "description": "Annual financials for each company in the S&P 500, taken from the companies' own 10-K filings with the US Securities and Exchange Commission (SEC EDGAR XBRL data): revenue, operating income, net income, diluted EPS, total assets, stockholders' equity, operating cash flow and diluted share count, for the latest fiscal year filed. The list of companies is sourced from Wikipedia.",
+  "description": "S&P 500 companies made about $2.3 trillion in profit in their latest financial year, 13 cents on every dollar of revenue, and ten of them made nearly two-fifths of it. Revenue, profit, assets, cash flow and earnings per share for every company in the index, from their annual 10-K filings with the US Securities and Exchange Commission.",
   "licenses": [
     {
       "name": "CC-BY-SA-4.0",
@@ -24,9 +28,131 @@
   ],
   "views": [
     {
+      "name": "top-ten-profits",
+      "title": "Ten companies made nearly two-fifths of S&P 500 profits",
+      "description": "Net income in each company's latest financial year, US dollars.",
+      "resourceName": "constituents-financials",
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "isValid(datum['Net Income'])"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "max",
+                "field": "Net Income",
+                "as": "net_income"
+              },
+              {
+                "op": "min",
+                "field": "Name",
+                "as": "company_raw"
+              }
+            ],
+            "groupby": [
+              "CIK"
+            ]
+          },
+          {
+            "calculate": "replace(datum.company_raw, ' (Class A)', '')",
+            "as": "Company"
+          },
+          {
+            "calculate": "datum.net_income / 1e9",
+            "as": "Net income ($bn)"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "net_income",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 10"
+          },
+          {
+            "calculate": "'$' + format(datum['Net income ($bn)'], '.0f') + 'bn'",
+            "as": "label"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "Company",
+                "type": "nominal",
+                "sort": "-x",
+                "axis": {
+                  "title": null,
+                  "labelLimit": 220
+                }
+              },
+              "x": {
+                "field": "Net income ($bn)",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Net income, latest year (US$ billion)",
+                  "format": ",d"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Company",
+                  "type": "nominal"
+                },
+                {
+                  "field": "label",
+                  "type": "nominal",
+                  "title": "Net income"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "Company",
+                "type": "nominal",
+                "sort": "-x"
+              },
+              "x": {
+                "field": "Net income ($bn)",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
       "name": "revenue-vs-net-margin",
-      "title": "Revenue vs. Net Profit Margin",
-      "description": "Each dot is a company, plotted by its revenue for the latest fiscal year (x, log scale, USD billions) against net income as a share of revenue (y). Figures come from each company's 10-K filing with the SEC.",
+      "title": "Most S&P 500 companies keep between 5 and 25 cents of each dollar of revenue as profit",
+      "description": "Each dot is a company: revenue in its latest financial year (log scale) against net income as a share of revenue.",
       "resources": [
         "scatter-data"
       ],
@@ -46,14 +172,15 @@
         "marks": [
           {
             "type": "ruleY",
-            "y": 0
+            "y": 0,
+            "stroke": "#8b929d"
           },
           {
             "type": "dot",
             "x": "revenue_b",
             "y": "net_margin_pct",
-            "fill": "steelblue",
-            "fillOpacity": 0.6,
+            "fill": "#111827",
+            "fillOpacity": 0.35,
             "r": 4,
             "tip": true,
             "channels": {
