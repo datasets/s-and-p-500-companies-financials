@@ -7,7 +7,7 @@ Accenture,IT Consulting & Other Services,74.18,11.3,2026-08-31
 Adobe Inc.,Application Software,23.77,30.0,2025-11-28
 Advanced Micro Devices,Semiconductors,34.64,12.5,2025-12-27
 Aflac,Life & Health Insurance,17.16,21.2,2025-12-31
-Agilent Technologies,Life Sciences Tools & Services,6.95,18.8,2025-10-31
+Agilent Technologies,Life Sciences Tools & Services,7.55,19.3,2026-10-31
 Air Products,Industrial Gases,12.99,4.1,2026-09-30
 Airbnb,"Hotels, Resorts & Cruise Lines",12.24,20.5,2025-12-31
 Akamai Technologies,Internet Services & Infrastructure,4.21,10.7,2025-12-31
@@ -69,7 +69,7 @@ Boeing,Aerospace & Defense,89.46,2.5,2025-12-31
 Booking Holdings,"Hotels, Resorts & Cruise Lines",26.92,20.1,2025-12-31
 Boston Scientific,Health Care Equipment,20.07,14.4,2025-12-31
 Bristol Myers Squibb,Pharmaceuticals,48.19,14.6,2025-12-31
-Broadcom,Semiconductors,63.89,36.2,2025-11-02
+Broadcom,Semiconductors,106.53,42.7,2026-11-01
 Broadridge Financial Solutions,Data Processing & Outsourced Services,7.48,15.0,2026-06-30
 Brown & Brown,Insurance Brokers,5.9,17.9,2025-12-31
 Brown–Forman,Distillers & Vintners,3.93,18.2,2026-04-30
@@ -138,7 +138,7 @@ Darden Restaurants,Restaurants,13.21,9.1,2026-05-31
 Datadog,Application Software,3.43,3.1,2025-12-31
 DaVita,Health Care Services,13.64,5.5,2025-12-31
 Deckers Brands,Footwear,5.47,18.7,2026-03-31
-Deere & Company,Agricultural & Farm Machinery,45.68,11.0,2025-11-02
+Deere & Company,Agricultural & Farm Machinery,47.7,10.2,2026-11-01
 Dell Technologies,"Technology Hardware, Storage & Peripherals",113.54,5.2,2026-01-30
 Delta Air Lines,Passenger Airlines,63.36,7.9,2025-12-31
 Devon Energy,Oil & Gas Exploration & Production,17.19,15.4,2025-12-31
@@ -267,7 +267,7 @@ Johnson Controls,Building Products,25.67,11.1,2026-09-30
 JPMorgan Chase,Diversified Banks,182.45,31.3,2025-12-31
 Keurig Dr Pepper,Soft Drinks & Non-alcoholic Beverages,16.6,12.5,2025-12-31
 KeyCorp,Regional Banks,7.51,24.3,2025-12-31
-Keysight Technologies,Electronic Equipment & Instruments,5.38,15.8,2025-10-31
+Keysight Technologies,Electronic Equipment & Instruments,7.16,21.1,2026-10-31
 Kimberly-Clark,Household Products,16.45,12.3,2025-12-31
 Kimco Realty,Retail REITs,2.14,27.3,2025-12-31
 Kinder Morgan,Oil & Gas Storage & Transportation,16.94,18.0,2025-12-31
@@ -327,7 +327,7 @@ News Corp (Class B),Publishing,9.03,6.3,2026-06-30
 NextEra Energy,Multi-Utilities,27.41,24.9,2025-12-31
 "Nike, Inc.","Apparel, Accessories & Luxury Goods",46.4,6.7,2026-05-31
 NiSource,Multi-Utilities,6.52,14.3,2025-12-31
-Nordson Corporation,Industrial Machinery & Supplies & Components,2.79,17.4,2025-10-31
+Nordson Corporation,Industrial Machinery & Supplies & Components,3.08,19.0,2026-10-31
 Norfolk Southern,Rail Transportation,12.18,23.6,2025-12-31
 Northern Trust,Asset Management & Custody Banks,8.09,21.5,2025-12-31
 Northrop Grumman,Aerospace & Defense,41.95,10.0,2025-12-31
@@ -420,8 +420,7 @@ Steris,Health Care Equipment,5.94,13.2,2026-03-31
 Stryker Corporation,Health Care Equipment,25.12,12.9,2025-12-31
 Supermicro,"Technology Hardware, Storage & Peripherals",39.06,5.7,2026-06-30
 Synchrony Financial,Consumer Finance,18.99,18.7,2025-12-31
-Synopsys,Application Software,7.05,18.9,2025-10-31
-Sysco,Food Distributors,84.55,2.1,2026-06-27
+Synopsys,Application Software,9.77,8.1,2026-10-31
 T-Mobile US,Wireless Telecommunication Services,88.31,12.4,2025-12-31
 T. Rowe Price,Asset Management & Custody Banks,7.31,28.5,2025-12-31
 Take-Two Interactive,Interactive Home Entertainment,6.66,-4.5,2026-03-31
