@@ -36,6 +36,7 @@ ANNUAL_FORMS = {"10-K", "10-K/A"}
 # Used only when the listed CIK has no 10-K data.
 PREDECESSOR_CIK = {
     "XOM": 34088,  # Exxon Mobil Corp; ticker now maps to ExxonMobil Holdings Corp
+    "SYY": 96021,  # Sysco Corp; ticker now maps to a new registrant without a 10-K
 }
 
 # Companies whose `Revenues` tag is not their total revenue: their contract
