@@ -12,7 +12,6 @@ APD,Air Products,Industrial Gases
 ABNB,Airbnb,"Hotels, Resorts & Cruise Lines"
 AKAM,Akamai Technologies,Internet Services & Infrastructure
 ALB,Albemarle Corporation,Specialty Chemicals
-ARE,Alexandria Real Estate Equities,Office REITs
 ALGN,Align Technology,Health Care Supplies
 ALLE,Allegion,Building Products
 LNT,Alliant Energy,Electric Utilities
@@ -96,6 +95,7 @@ CF,CF Industries,Fertilizers & Agricultural Chemicals
 CRL,Charles River Laboratories,Life Sciences Tools & Services
 SCHW,Charles Schwab Corporation,Investment Banking & Brokerage
 CHTR,Charter Communications,Cable & Satellite
+LNG,Cheniere Energy,Oil & Gas Storage & Transportation
 CVX,Chevron Corporation,Integrated Oil & Gas
 CMG,Chipotle Mexican Grill,Restaurants
 CB,Chubb Limited,Property & Casualty Insurance
@@ -320,7 +320,6 @@ MPWR,Monolithic Power Systems,Semiconductors
 MNST,Monster Beverage,Soft Drinks & Non-alcoholic Beverages
 MCO,Moody's Corporation,Financial Exchanges & Data
 MS,Morgan Stanley,Investment Banking & Brokerage
-MOS,Mosaic Company (The),Fertilizers & Agricultural Chemicals
 MSI,Motorola Solutions,Communications Equipment
 MSCI,MSCI,Financial Exchanges & Data
 NDAQ,"Nasdaq, Inc.",Financial Exchanges & Data
@@ -394,6 +393,7 @@ RVTY,Revvity,Health Care Equipment
 HOOD,Robinhood Markets,Investment Banking & Brokerage
 RKT,Rocket Companies,Commercial & Residential Mortgage Finance
 ROK,Rockwell Automation,Electrical Components & Equipment
+ROIV,Roivant Sciences,Biotechnology
 ROL,"Rollins, Inc.",Environmental & Facilities Services
 ROP,Roper Technologies,Electronic Equipment & Instruments
 ROST,Ross Stores,Apparel Retail
