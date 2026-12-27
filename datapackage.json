@@ -28,9 +28,218 @@
   ],
   "views": [
     {
-      "name": "top-ten-profits",
+      "name": "profit-concentration",
       "title": "Ten companies made nearly two-fifths of S&P 500 profits",
-      "description": "Net income in each company's latest financial year, US dollars.",
+      "description": "Every company in the index, from the biggest profit to the biggest loss: net income in its latest financial year.",
+      "resources": [
+        "constituents-financials"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "titleFontWeight": "normal",
+            "gridColor": "#e5e7eb",
+            "domainColor": "#9ca3af",
+            "tickColor": "#9ca3af"
+          },
+          "text": {
+            "fontSize": 12
+          }
+        },
+        "transform": [
+          {
+            "calculate": "toNumber(datum['Net Income'])",
+            "as": "ni_num"
+          },
+          {
+            "filter": "isValid(datum.ni_num) && isFinite(datum.ni_num)"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "max",
+                "field": "ni_num",
+                "as": "net_income"
+              },
+              {
+                "op": "min",
+                "field": "Name",
+                "as": "company_raw"
+              }
+            ],
+            "groupby": [
+              "CIK"
+            ]
+          },
+          {
+            "calculate": "datum.net_income / 1e9",
+            "as": "bn"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "net_income",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "calculate": "datum.rank - 1",
+            "as": "left"
+          },
+          {
+            "calculate": "datum.rank <= 10 ? 'top' : 'rest'",
+            "as": "grp"
+          },
+          {
+            "calculate": "0",
+            "as": "zero"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "rect"
+            },
+            "encoding": {
+              "x": {
+                "field": "left",
+                "type": "quantitative",
+                "scale": {
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Companies, ranked by profit",
+                  "tickCount": 5,
+                  "grid": false
+                }
+              },
+              "x2": {
+                "field": "rank"
+              },
+              "y": {
+                "field": "zero",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Net income ($ billion)",
+                  "tickCount": 5
+                }
+              },
+              "y2": {
+                "field": "bn"
+              },
+              "color": {
+                "field": "grp",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "top",
+                    "rest"
+                  ],
+                  "range": [
+                    "#f97316",
+                    "#111827"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "company_raw",
+                  "type": "nominal",
+                  "title": "Company"
+                },
+                {
+                  "field": "bn",
+                  "type": "quantitative",
+                  "format": "$,.1f",
+                  "title": "Net income, $bn"
+                }
+              ]
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 22,
+                  "y": 105
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "text": "Ten companies: nearly two-fifths",
+              "align": "left",
+              "dx": 0,
+              "dy": 0,
+              "fontSize": 12,
+              "color": "#c2410c",
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "y",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 60,
+                  "y": 22
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "text": "Everyone else",
+              "align": "left",
+              "dx": 0,
+              "dy": 0,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "x",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "y",
+                "type": "quantitative"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "top-ten-profits",
+      "title": "Microsoft, Apple, Alphabet and Nvidia each made more than $100 billion",
+      "description": "The ten biggest profits in the S&P 500: net income in each company's latest financial year.",
       "resourceName": "constituents-financials",
       "specType": "vega-lite",
       "spec": {
