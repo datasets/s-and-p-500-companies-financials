@@ -2,6 +2,10 @@
 
 S&P 500 companies made more than $2.3 trillion in profit in their latest financial year, 13 cents on every dollar of revenue, and ten of them made nearly two-fifths of it. Revenue, profit, assets, cash flow and earnings per share for almost every company in the index, from their annual 10-K filings with the US Securities and Exchange Commission. The S&P 500 is a free-float, capitalization-weighted index of about 500 large publicly listed US companies.
 
+## Stories from this data
+
+- [iPhone sales by year: how it became half of Apple](https://datahub.io/blog/iphone-half-of-apple): Apple sold 125 million iPhones in fiscal 2012 and 231 million in 2015, and stopped giving the number after 2018. The money kept coming: a record $254 billion in fiscal 2026. That is 53% of Apple's sales, down from two-thirds in 2015.
+
 ## Data
 
 * Company list: `data/constituents.csv`, extracted from Wikipedia's [List of S&P 500 companies][sp-list].
